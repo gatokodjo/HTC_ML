@@ -1,0 +1,29 @@
+Check,Status,Details
+Experimental run count,PASS,40 experimental runs
+Distinct operating conditions,PASS,15 distinct operating conditions
+Balanced feedstock representation,PASS,20 CNS and 20 DPS runs
+Unique experimental run identifiers,PASS,All run identifiers are unique
+Missing-value verification,PASS,No missing modelling values
+Outer condition separation,PASS,No overlapping outer training and evaluation conditions
+Inner tuning separation,PASS,No condition leakage into inner tuning
+Complete outer evaluation,PASS,Each experimental run belongs to one outer fold
+Original observations preserved,PASS,All prediction records match original measurements
+Correct outer-fold assignment,PASS,Every prediction corresponds to its held-out condition
+Finite model predictions,PASS,No infinite or missing predictions
+Prediction record completeness,PASS,3800 out-of-fold predictions
+MAE reproduction,PASS,Maximum numerical difference: 4.441e-16
+RMSE reproduction,PASS,Maximum numerical difference: 4.441e-16
+R2 reproduction,PASS,Maximum numerical difference: 1.110e-16
+Balanced_MAE reproduction,PASS,Maximum numerical difference: 8.882e-16
+Balanced_RMSE reproduction,PASS,Maximum numerical difference: 8.882e-16
+Balanced_R2 reproduction,PASS,Maximum numerical difference: 8.882e-16
+Complete metric reproduction,PASS,All 189 performance records independently checked
+Yield_pct prediction bounds,PASS,0 predictions outside physical bounds
+HHV_MJkg prediction bounds,PASS,0 predictions outside physical bounds
+Ash_pct prediction bounds,PASS,0 predictions outside physical bounds
+Hard monotonic constraints,PASS,All four constrained model configurations
+Ash constraint exclusion,PASS,No unsupported ash monotonicity requirement imposed
+SHAP prediction reconstruction,PASS,Maximum error: 2.842e-14
+Global SHAP completeness,PASS,Four variables for every target-run prediction
+Within-feedstock SHAP completeness,PASS,Three operating variables for every target-run prediction
+SHAP explanation completeness,PASS,120 global and 120 within-feedstock explanations

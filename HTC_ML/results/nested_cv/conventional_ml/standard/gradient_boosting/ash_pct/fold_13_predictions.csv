@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_18,C13,CNS,Conventional ML,Standard,Gradient Boosting,Ash_pct,13,1.91,1.8135352299543566
+DPS_18,C13,DPS,Conventional ML,Standard,Gradient Boosting,Ash_pct,13,1.38,1.3311739909811882

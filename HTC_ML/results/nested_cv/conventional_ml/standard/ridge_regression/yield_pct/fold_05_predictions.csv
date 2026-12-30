@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_06,C05,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,5,66.5,68.91077280035627
+DPS_06,C05,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,5,67.13,67.70862002257849

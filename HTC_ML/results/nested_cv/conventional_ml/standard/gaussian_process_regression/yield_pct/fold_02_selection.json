@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 2,
+    "Held_Out_Condition": "C02",
+    "Best_Parameters": "{\"alpha\": 0.01, \"kernel\": \"RBF\", \"length_scale\": 3.0}",
+    "Best_Inner_Balanced_MAE": 2.331001427067324,
+    "Elapsed_Seconds": 1.299196720123291
+}

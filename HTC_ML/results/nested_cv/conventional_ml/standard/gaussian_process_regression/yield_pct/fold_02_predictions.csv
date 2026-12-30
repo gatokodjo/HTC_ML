@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,66.525,65.29853968407988
+CNS_03,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,61.95,65.29853968407988
+CNS_10,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.65,65.29853968407988
+CNS_13,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.925,65.29853968407988
+CNS_14,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,68.15,65.29853968407988
+CNS_17,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,67.7,65.29853968407988
+DPS_02,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,64.95,61.51441710111372
+DPS_03,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.08,61.51441710111372
+DPS_10,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,64.88,61.51441710111372
+DPS_13,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.48,61.51441710111372
+DPS_14,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,64.75,61.51441710111372
+DPS_17,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.35,61.51441710111372

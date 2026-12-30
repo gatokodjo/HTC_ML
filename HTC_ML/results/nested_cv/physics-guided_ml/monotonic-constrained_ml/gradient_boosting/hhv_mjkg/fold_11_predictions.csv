@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_15,C11,CNS,Physics-guided ML,Monotonic-constrained ML,Gradient Boosting,HHV_MJkg,11,29.83,29.990168222057154
+DPS_15,C11,DPS,Physics-guided ML,Monotonic-constrained ML,Gradient Boosting,HHV_MJkg,11,25.33,23.576561079942834

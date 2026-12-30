@@ -1,0 +1,4 @@
+Feature_1,Feature_2,Pearson_r
+Temperature_C,X1_InvTemp_perK,-0.9997461547367134
+Temperature_C,X2_LogSeverity,0.9475444968530211
+X1_InvTemp_perK,X2_LogSeverity,-0.9469598956106637

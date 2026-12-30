@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.98,1.9848204347919456
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.97,1.9848204347919456
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,2.0,1.9848204347919456
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,2.0,1.9848204347919456
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.99,1.9848204347919456
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,2.03,1.9848204347919456
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.48,1.631842328147652
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.78,1.631842328147652
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.68,1.631842328147652
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.64,1.631842328147652
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.64,1.631842328147652
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.61,1.631842328147652

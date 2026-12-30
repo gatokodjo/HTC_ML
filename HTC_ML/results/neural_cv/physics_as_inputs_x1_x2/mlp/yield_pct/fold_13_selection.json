@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 13,
+    "Held_Out_Condition": "C13",
+    "Best_Parameters": "{\"weight_decay\": 0.01}",
+    "Mean_Inner_Balanced_MAE": 2.8702410681099213,
+    "Elapsed_Seconds": 3.581541061401367
+}

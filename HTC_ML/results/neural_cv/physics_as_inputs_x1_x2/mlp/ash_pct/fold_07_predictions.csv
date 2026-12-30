@@ -1,0 +1,11 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Seed,Outer_Fold,Observed,Predicted
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,7,2.32,2.066386396600275
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,7,1.87,1.8246354151906878
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,7,2.32,2.1146481996625557
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,7,1.87,1.8336934177464819
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,7,2.32,2.1838330280036606
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,7,1.87,1.8619185601968111
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,7,2.32,2.2192261160718063
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,7,1.87,1.9067866537027496
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,7,2.32,2.1192924488666574
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,7,1.87,1.793169085981658

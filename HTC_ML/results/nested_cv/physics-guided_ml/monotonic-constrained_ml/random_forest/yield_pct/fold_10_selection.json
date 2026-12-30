@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 10,
+    "Held_Out_Condition": "C10",
+    "Best_Parameters": "{\"max_depth\": null, \"max_features\": 0.75, \"min_samples_leaf\": 1}",
+    "Best_Inner_Balanced_MAE": 3.081002625976625,
+    "Elapsed_Seconds": 10.960303783416748
+}

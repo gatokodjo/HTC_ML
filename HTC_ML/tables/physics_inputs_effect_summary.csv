@@ -1,0 +1,10 @@
+Scope,Target,Improved,Degraded,Unchanged,Total,Improved_pct
+CNS,Ash_pct,1,4,0,5,20.0
+CNS,HHV_MJkg,3,2,0,5,60.0
+CNS,Yield_pct,2,3,0,5,40.0
+Combined,Ash_pct,2,3,0,5,40.0
+Combined,HHV_MJkg,1,4,0,5,20.0
+Combined,Yield_pct,2,3,0,5,40.0
+DPS,Ash_pct,4,1,0,5,80.0
+DPS,HHV_MJkg,1,4,0,5,20.0
+DPS,Yield_pct,1,4,0,5,20.0

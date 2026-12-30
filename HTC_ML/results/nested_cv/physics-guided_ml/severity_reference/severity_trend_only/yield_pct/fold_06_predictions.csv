@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_07,C06,CNS,Physics-guided ML,Severity reference,Severity trend only,Yield_pct,6,70.25,69.52554375000776
+DPS_07,C06,DPS,Physics-guided ML,Severity reference,Severity trend only,Yield_pct,6,73.5,73.06343595714888

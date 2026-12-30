@@ -1,0 +1,11 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Seed,Outer_Fold,Observed,Predicted
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,7,29.36,30.463181291179637
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,7,24.55,23.384243319188137
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,7,29.36,30.268808077545252
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,7,24.55,23.36337892528426
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,7,29.36,30.24811947988241
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,7,24.55,23.20772869621922
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,7,29.36,30.203549098740282
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,7,24.55,23.134503703597996
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,7,29.36,30.409458829764073
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,7,24.55,23.325536981757274

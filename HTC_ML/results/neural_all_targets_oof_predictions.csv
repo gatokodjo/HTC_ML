@@ -1,0 +1,1601 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Seed,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,1,63.5,67.80851182767546
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,1,65.25,67.70098891085708
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,1,63.5,68.49416658758105
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,1,65.25,67.44062579249534
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,1,63.5,67.34051750021602
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,1,65.25,68.18900742496085
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,1,63.5,67.79776370127311
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,1,65.25,67.71037726349486
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,1,63.5,66.6499608091146
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,1,65.25,67.70176404557448
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,66.525,65.49386793858987
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,61.95,65.49386793858987
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,65.65,65.49386793858987
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,65.925,65.49386793858987
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,68.15,65.49386793858987
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,67.7,65.49386793858987
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,64.95,62.66099506122591
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,65.08,62.66099506122591
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,64.88,62.66099506122591
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,65.48,62.66099506122591
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,64.75,62.66099506122591
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,2,65.35,62.66099506122591
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,66.525,66.211078667514
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,61.95,66.211078667514
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,65.65,66.211078667514
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,65.925,66.211078667514
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,68.15,66.211078667514
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,67.7,66.211078667514
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,64.95,62.560429631984526
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,65.08,62.560429631984526
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,64.88,62.560429631984526
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,65.48,62.560429631984526
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,64.75,62.560429631984526
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,2,65.35,62.560429631984526
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,66.525,65.06132679158168
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,61.95,65.06132679158168
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,65.65,65.06132679158168
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,65.925,65.06132679158168
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,68.15,65.06132679158168
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,67.7,65.06132679158168
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,64.95,62.57033935707078
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,65.08,62.57033935707078
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,64.88,62.57033935707078
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,65.48,62.57033935707078
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,64.75,62.57033935707078
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,2,65.35,62.57033935707078
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,66.525,64.58069978268705
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,61.95,64.58069978268705
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,65.65,64.58069978268705
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,65.925,64.58069978268705
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,68.15,64.58069978268705
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,67.7,64.58069978268705
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,64.95,62.505307988508065
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,65.08,62.505307988508065
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,64.88,62.505307988508065
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,65.48,62.505307988508065
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,64.75,62.505307988508065
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,2,65.35,62.505307988508065
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,66.525,64.70011821310034
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,61.95,64.70011821310034
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,65.65,64.70011821310034
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,65.925,64.70011821310034
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,68.15,64.70011821310034
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,67.7,64.70011821310034
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,64.95,62.814428607871086
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,65.08,62.814428607871086
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,64.88,62.814428607871086
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,65.48,62.814428607871086
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,64.75,62.814428607871086
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,2,65.35,62.814428607871086
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,3,60.975,58.51793739603505
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,3,54.5,55.16171713331474
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,3,60.975,58.32804468190331
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,3,54.5,54.31526475248208
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,3,60.975,58.08704468003776
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,3,54.5,53.89460362189769
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,3,60.975,57.38877746651128
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,3,54.5,56.298354610103445
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,3,60.975,58.33114283859445
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,3,54.5,56.18031346094171
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,4,66.6666666666667,61.14015976160828
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,4,54.6,60.53625561201393
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,4,66.6666666666667,60.465127417912605
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,4,54.6,60.471904372257896
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,4,66.6666666666667,62.11652690581348
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,4,54.6,61.37031462799847
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,4,66.6666666666667,62.438601632459566
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,4,54.6,61.6320465410746
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,4,66.6666666666667,62.027521115539194
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,4,54.6,61.29469335073423
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,5,66.5,67.36899450055395
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,5,67.13,67.87331701186703
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,5,66.5,67.63983779667203
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,5,67.13,67.74523287518008
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,5,66.5,68.48001117112477
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,5,67.13,69.66220748190206
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,5,66.5,68.88267567484522
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,5,67.13,69.22625407066171
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,5,66.5,67.7436742523858
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,5,67.13,69.34825925663417
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,6,70.25,68.90845905419113
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,6,73.5,72.81360213513014
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,6,70.25,69.57541013021842
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,6,73.5,70.98251292735534
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,6,70.25,68.52957859117184
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,6,73.5,70.61671705214775
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,6,70.25,70.2443438406982
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,6,73.5,72.05357133633737
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,6,70.25,69.52617497332187
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,6,73.5,72.60159415564831
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,7,66.05,61.2637371159794
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,7,60.55,61.960382226695465
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,7,66.05,62.6804810323265
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,7,60.55,64.40546156244825
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,7,66.05,62.642224140623746
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,7,60.55,61.663496797424195
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,7,66.05,62.71169026600679
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,7,60.55,62.62629592740423
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,7,66.05,62.723012698390356
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,7,60.55,63.63906122282412
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,8,68.075,70.22625278393937
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,8,73.0,71.59942172135416
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,8,68.075,68.14808531129881
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,8,73.0,70.05791236807946
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,8,68.075,68.63520456784599
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,8,73.0,69.80871098872281
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,8,68.075,69.77237128558512
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,8,73.0,70.55110416726005
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,8,68.075,70.01457751933063
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,8,73.0,70.06547123678365
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,9,67.075,66.95652440581202
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,9,68.5,64.07206798302877
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,9,67.075,65.56756617249098
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,9,68.5,62.92209889857843
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,9,67.075,66.44845164788421
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,9,68.5,63.6607384710652
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,9,67.075,66.98511080233298
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,9,68.5,63.84916997515571
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,9,67.075,66.97676833233719
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,9,68.5,64.50164394128795
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,10,64.725,65.00852110728115
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,10,64.75,61.79836302002792
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,10,64.725,62.474624259161374
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,10,64.75,60.89523393063089
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,10,64.725,64.81849844361632
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,10,64.75,61.70452809140947
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,10,64.725,64.28123214968615
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,10,64.75,61.80529793198644
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,10,64.725,63.66986255543617
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,10,64.75,61.59398645917102
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,11,62.75,59.92070044615832
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,11,53.85,55.644134197055905
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,11,62.75,58.59042756569981
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,11,53.85,53.846116079791656
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,11,62.75,57.676731649858695
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,11,53.85,56.57200802756833
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,11,62.75,59.82692225506392
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,11,53.85,57.068227112464406
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,11,62.75,58.29801903824852
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,11,53.85,54.94427498557872
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,12,64.55,68.47010167202932
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,12,64.25,69.92926675658647
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,12,64.55,68.89990995953946
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,12,64.25,70.72900095067804
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,12,64.55,68.8413964698214
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,12,64.25,70.25429691541159
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,12,64.55,68.26556110072534
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,12,64.25,70.83557101992369
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,12,64.55,66.53701705616294
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,12,64.25,70.13081946846043
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,13,70.75,73.37952935603846
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,13,73.38,74.00673850061635
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,13,70.75,69.38586153658841
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,13,73.38,73.35820120872592
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,13,70.75,71.46500861481817
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,13,73.38,72.53787075682757
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,13,70.75,73.51502703911223
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,13,73.38,73.45635820177198
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,13,70.75,74.16735840792607
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,13,73.38,71.79506004254107
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,14,60.235,64.1531414227217
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,14,60.78,60.67475355737832
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,14,60.235,63.809500701619214
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,14,60.78,61.58300535378089
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,14,60.235,64.65230212412249
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,14,60.78,61.28563386098169
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,14,60.235,65.09156390614923
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,14,60.78,61.587805740494275
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,14,60.235,65.20383111634776
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,14,60.78,61.83243078053674
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,15,60.0,63.62111256354603
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,15,55.25,58.93158079971971
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,15,60.0,64.42382516021685
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,15,55.25,56.16464366454169
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,15,60.0,64.05302454986676
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,15,55.25,58.39432066956369
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,15,60.0,62.67813055742984
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,15,55.25,58.470030024282366
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,15,60.0,64.37517568561032
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,15,55.25,57.86545280071707
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,1,63.5,67.79926287951054
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,1,65.25,66.88539764751117
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,1,63.5,67.1318786777658
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,1,65.25,67.37997852076305
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,1,63.5,67.84175228079563
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,1,65.25,67.72365876283229
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,1,63.5,68.12229956499705
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,1,65.25,67.04347802782019
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,1,63.5,68.32440440208691
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,1,65.25,67.50278378374828
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,66.525,65.06232934301924
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,61.95,65.06232934301924
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,65.65,65.06232934301924
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,65.925,65.06232934301924
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,68.15,65.06232934301924
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,67.7,65.06232934301924
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,64.95,62.98954247465096
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,65.08,62.98954247465096
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,64.88,62.98954247465096
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,65.48,62.98954247465096
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,64.75,62.98954247465096
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,2,65.35,62.98954247465096
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,66.525,65.83613734066886
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,61.95,65.83613734066886
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,65.65,65.83613734066886
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,65.925,65.83613734066886
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,68.15,65.83613734066886
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,67.7,65.83613734066886
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,64.95,62.4763582403143
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,65.08,62.4763582403143
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,64.88,62.4763582403143
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,65.48,62.4763582403143
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,64.75,62.4763582403143
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,2,65.35,62.4763582403143
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,66.525,64.66318021688565
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,61.95,64.66318021688565
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,65.65,64.66318021688565
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,65.925,64.66318021688565
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,68.15,64.66318021688565
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,67.7,64.66318021688565
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,64.95,61.96477614220495
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,65.08,61.96477614220495
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,64.88,61.96477614220495
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,65.48,61.96477614220495
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,64.75,61.96477614220495
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,2,65.35,61.96477614220495
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,66.525,63.95147323040229
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,61.95,63.95147323040229
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,65.65,63.95147323040229
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,65.925,63.95147323040229
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,68.15,63.95147323040229
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,67.7,63.95147323040229
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,64.95,61.891142888112306
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,65.08,61.891142888112306
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,64.88,61.891142888112306
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,65.48,61.891142888112306
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,64.75,61.891142888112306
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,2,65.35,61.891142888112306
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,66.525,64.33105137034404
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,61.95,64.33105137034404
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,65.65,64.33105137034404
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,65.925,64.33105137034404
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,68.15,64.33105137034404
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,67.7,64.33105137034404
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,64.95,62.39909528603295
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,65.08,62.39909528603295
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,64.88,62.39909528603295
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,65.48,62.39909528603295
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,64.75,62.39909528603295
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,2,65.35,62.39909528603295
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,3,60.975,56.60020656393897
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,3,54.5,54.142888782267946
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,3,60.975,58.50650213016594
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,3,54.5,54.23802988349347
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,3,60.975,56.65352995175244
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,3,54.5,54.16028547752499
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,3,60.975,56.71679092437975
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,3,54.5,53.5779621429742
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,3,60.975,57.3499880314682
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,3,54.5,53.68857703287981
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,4,66.6666666666667,63.46309548167789
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,4,54.6,62.57039317235064
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,4,66.6666666666667,62.13721262338072
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,4,54.6,62.146351908300915
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,4,66.6666666666667,64.43941047718721
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,4,54.6,62.03359924690244
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,4,66.6666666666667,64.43467124810964
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,4,54.6,62.09292447214981
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,4,66.6666666666667,62.504090713374346
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,4,54.6,61.46357442695938
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,5,66.5,69.45430611552061
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,5,67.13,68.39012245045743
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,5,66.5,67.63507010475368
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,5,67.13,67.9337060170961
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,5,66.5,69.05513842044779
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,5,67.13,68.90436969864723
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,5,66.5,68.98005330128447
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,5,67.13,68.85897239244474
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,5,66.5,68.69130095604825
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,5,67.13,68.12853699250623
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,6,70.25,69.58892766156612
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,6,73.5,70.08515781035797
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,6,70.25,69.83085812364081
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,6,73.5,71.48241202512034
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,6,70.25,68.43593605297482
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,6,73.5,70.0435434976057
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,6,70.25,67.34455842809535
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,6,73.5,70.39363189856365
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,6,70.25,68.59387280554745
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,6,73.5,70.26907555310999
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,7,66.05,62.56416293622343
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,7,60.55,63.700743995939426
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,7,66.05,60.991209181739606
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,7,60.55,61.54551181682052
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,7,66.05,62.53716381532941
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,7,60.55,64.13117407846451
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,7,66.05,62.903062952538555
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,7,60.55,62.91703435047125
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,7,66.05,62.429282183767285
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,7,60.55,63.23157113537004
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,8,68.075,70.93858616747909
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,8,73.0,70.62604632024203
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,8,68.075,70.49414183788173
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,8,73.0,71.41467385950683
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,8,68.075,69.74297129368964
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,8,73.0,69.49554132937483
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,8,68.075,70.0899919996406
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,8,73.0,71.21223711038972
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,8,68.075,70.52149367900526
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,8,73.0,71.1803302408216
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,9,67.075,68.39514556312972
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,9,68.5,64.26668151369944
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,9,67.075,67.76175643400347
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,9,68.5,63.700465275106886
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,9,67.075,68.78004961020875
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,9,68.5,63.601406996725586
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,9,67.075,67.93224235608712
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,9,68.5,62.42305169666195
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,9,67.075,68.62401921546886
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,9,68.5,63.33693696724304
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,10,64.725,64.4539236966182
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,10,64.75,62.28361151597882
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,10,64.725,65.07250150733964
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,10,64.75,62.22712708085373
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,10,64.725,63.53395965942526
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,10,64.75,62.48656382756589
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,10,64.725,64.38302414265237
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,10,64.75,62.33235664021511
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,10,64.725,64.47920064983504
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,10,64.75,62.084037296730834
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,11,62.75,60.33495850515191
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,11,53.85,57.533141816297395
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,11,62.75,58.2822708754815
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,11,53.85,55.353858947604266
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,11,62.75,59.91000161962964
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,11,53.85,56.674442143581594
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,11,62.75,60.83915139769985
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,11,53.85,55.51157774046417
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,11,62.75,61.19929291780066
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,11,53.85,55.987809458218415
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,12,64.55,71.36057741301444
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,12,64.25,71.63139556945266
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,12,64.55,70.55477582259161
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,12,64.25,72.1002540016042
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,12,64.55,71.49534934421621
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,12,64.25,71.79246109984176
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,12,64.55,71.50664944194976
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,12,64.25,72.07860197320643
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,12,64.55,71.92220092130195
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,12,64.25,72.95039191317018
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,13,70.75,73.85695083670768
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,13,73.38,72.71102764281622
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,13,70.75,73.36431744258411
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,13,73.38,73.76865153225256
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,13,70.75,73.22200910947743
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,13,73.38,71.91625696242406
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,13,70.75,71.89350400549975
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,13,73.38,72.4770853858662
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,13,70.75,71.44183920925617
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,13,73.38,72.662986011719
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,14,60.235,64.41943448187932
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,14,60.78,62.6618370156856
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,14,60.235,64.07530011790408
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,14,60.78,60.99758814665746
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,14,60.235,64.83009802203117
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,14,60.78,62.743287768681306
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,14,60.235,64.35125915351914
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,14,60.78,62.007276916625024
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,14,60.235,64.85430051163571
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,14,60.78,62.390693890085224
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,15,60.0,62.104221919724075
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2026,15,55.25,57.237452224638446
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,15,60.0,64.83375567994003
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2027,15,55.25,59.0681127218892
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,15,60.0,60.56474088660361
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2028,15,55.25,59.18762330707463
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,15,60.0,63.61801826095751
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2029,15,55.25,57.70060373316772
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,15,60.0,62.59436549285578
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Yield_pct,2030,15,55.25,58.40940592162834
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,1,63.5,67.28889357944693
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,1,65.25,66.47714499608024
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,1,63.5,66.56390501095728
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,1,65.25,66.44406866163911
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,1,63.5,67.88173603612837
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,1,65.25,67.44192304233343
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,1,63.5,67.31345357677175
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,1,65.25,66.63964289723326
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,1,63.5,68.3559174293599
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,1,65.25,67.66106661854701
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,66.525,65.15136335092974
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,61.95,65.15136335092974
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,65.65,65.15136335092974
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,65.925,65.15136335092974
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,68.15,65.15136335092974
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,67.7,65.15136335092974
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,64.95,63.21025634385922
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,65.08,63.21025634385922
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,64.88,63.21025634385922
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,65.48,63.21025634385922
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,64.75,63.21025634385922
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,2,65.35,63.21025634385922
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,66.525,65.7280997347877
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,61.95,65.7280997347877
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,65.65,65.7280997347877
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,65.925,65.7280997347877
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,68.15,65.7280997347877
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,67.7,65.7280997347877
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,64.95,62.39496890145664
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,65.08,62.39496890145664
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,64.88,62.39496890145664
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,65.48,62.39496890145664
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,64.75,62.39496890145664
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,2,65.35,62.39496890145664
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,66.525,64.38021097828573
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,61.95,64.38021097828573
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,65.65,64.38021097828573
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,65.925,64.38021097828573
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,68.15,64.38021097828573
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,67.7,64.38021097828573
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,64.95,62.0627241750919
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,65.08,62.0627241750919
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,64.88,62.0627241750919
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,65.48,62.0627241750919
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,64.75,62.0627241750919
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,2,65.35,62.0627241750919
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,66.525,64.12550092677387
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,61.95,64.12550092677387
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,65.65,64.12550092677387
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,65.925,64.12550092677387
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,68.15,64.12550092677387
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,67.7,64.12550092677387
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,64.95,61.92866403693244
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,65.08,61.92866403693244
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,64.88,61.92866403693244
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,65.48,61.92866403693244
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,64.75,61.92866403693244
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,2,65.35,61.92866403693244
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,66.525,64.39828593719487
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,61.95,64.39828593719487
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,65.65,64.39828593719487
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,65.925,64.39828593719487
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,68.15,64.39828593719487
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,67.7,64.39828593719487
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,64.95,62.61100983661282
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,65.08,62.61100983661282
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,64.88,62.61100983661282
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,65.48,62.61100983661282
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,64.75,62.61100983661282
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,2,65.35,62.61100983661282
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,3,60.975,56.785000071595626
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,3,54.5,54.64656219722623
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,3,60.975,58.53402693994879
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,3,54.5,55.145035435538894
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,3,60.975,56.79001060275124
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,3,54.5,54.14519212465543
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,3,60.975,56.90164579091157
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,3,54.5,53.61885320404376
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,3,60.975,57.407590422002286
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,3,54.5,53.72583669334516
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,4,66.6666666666667,63.5368619722268
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,4,54.6,62.73301087349901
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,4,66.6666666666667,62.68888723760533
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,4,54.6,62.469557464973775
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,4,66.6666666666667,64.43856141926804
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,4,54.6,61.99206385646258
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,4,66.6666666666667,64.4220226783414
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,4,54.6,62.09893534413883
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,4,66.6666666666667,62.52068113025864
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,4,54.6,61.480815270842726
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,5,66.5,69.44971082963878
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,5,67.13,68.38809273219833
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,5,66.5,67.64364787812791
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,5,67.13,67.92556961849863
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,5,66.5,69.05350039012205
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,5,67.13,68.90350476387589
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,5,66.5,68.97125307344673
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,5,67.13,68.85622655590208
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,5,66.5,68.68843710819338
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,5,67.13,68.13087815469295
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,6,70.25,70.04457470391294
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,6,73.5,70.4858447996348
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,6,70.25,69.09607646849342
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,6,73.5,71.97690954605397
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,6,70.25,68.08129945540057
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,6,73.5,70.47877565898138
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,6,70.25,66.7230249397418
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,6,73.5,71.09997914553662
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,6,70.25,68.40920370266282
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,6,73.5,70.71031681938821
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,7,66.05,62.70041159486169
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,7,60.55,63.41579896665932
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,7,66.05,61.09889995828095
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,7,60.55,61.727136011936935
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,7,66.05,62.48127569291202
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,7,60.55,64.17654350463216
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,7,66.05,62.916090377007734
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,7,60.55,62.9348491729832
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,7,66.05,62.45845050154612
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,7,60.55,63.20049570099752
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,8,68.075,71.03243206598015
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,8,73.0,70.36645475046399
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,8,68.075,71.48717984908689
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,8,73.0,72.56442933292509
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,8,68.075,69.51875950797236
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,8,73.0,69.6034955398354
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,8,68.075,70.02333404656859
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,8,73.0,71.64665618380171
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,8,68.075,70.26159661433675
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,8,73.0,71.03117643176357
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,9,67.075,68.32575253698901
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,9,68.5,65.24309301564986
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,9,67.075,66.84707618031322
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,9,68.5,65.11710762004556
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,9,67.075,68.82788477358102
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,9,68.5,64.40306227952321
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,9,67.075,68.05398057361066
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,9,68.5,63.90299472449146
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,9,67.075,68.34021165688382
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,9,68.5,64.54231964502519
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,10,64.725,64.32741821199927
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,10,64.75,62.29439140509328
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,10,64.725,65.12742398209221
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,10,64.75,62.04203138942085
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,10,64.725,63.68168428376568
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,10,64.75,62.48071197045977
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,10,64.725,64.3729807383433
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,10,64.75,62.32673486276883
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,10,64.725,64.46009811479293
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,10,64.75,62.01974798508113
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,11,62.75,59.878130602776835
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,11,53.85,57.1263939667701
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,11,62.75,57.95697579639415
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,11,53.85,55.01272373846853
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,11,62.75,59.922989201594405
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,11,53.85,56.15599727260805
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,11,62.75,60.7727763598954
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,11,53.85,55.35627892727006
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,11,62.75,61.17899214373978
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,11,53.85,55.90427337686982
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,12,64.55,71.45315106112527
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,12,64.25,71.42523389427822
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,12,64.55,70.35108351928588
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,12,64.25,71.93180872937421
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,12,64.55,71.46242868190997
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,12,64.25,71.81172997255733
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,12,64.55,71.39853309147738
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,12,64.25,72.08221607172717
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,12,64.55,71.79797119334997
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,12,64.25,72.92259284021878
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,13,70.75,72.9092689028976
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,13,73.38,72.673159433727
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,13,70.75,72.30388835107303
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,13,73.38,74.15726243712432
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,13,70.75,73.030856457064
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,13,73.38,72.91739635379075
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,13,70.75,71.88503235734004
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,13,73.38,73.31860367893498
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,13,70.75,71.06602253085315
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,13,73.38,73.28732703252929
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,14,60.235,64.35840433958177
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,14,60.78,62.5237397063498
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,14,60.235,64.07979294398149
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,14,60.78,61.2961128718513
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,14,60.235,64.75617820961061
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,14,60.78,62.57601198071083
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,14,60.235,64.35565605117229
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,14,60.78,61.91573951960664
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,14,60.235,64.77061531919547
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,14,60.78,62.3140575789339
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,15,60.0,62.143929712889104
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,15,55.25,57.505322125507654
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,15,60.0,65.85666139327752
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,15,55.25,57.21094747887875
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,15,60.0,62.650388166161115
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,15,55.25,59.058789644158956
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,15,60.0,63.63077103470662
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,15,55.25,57.707042307081096
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,15,60.0,62.644832981630245
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,15,55.25,58.4184423279884
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,1,29.85,28.465189261323275
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,1,20.63,21.648979522186387
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,1,29.85,28.422708351816013
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,1,20.63,21.689371482207026
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,1,29.85,28.50252737111284
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,1,20.63,21.660075800797898
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,1,29.85,28.40196178757861
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,1,20.63,21.76704767737582
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,1,29.85,28.56410357671127
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,1,20.63,21.649352476091654
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,29.82,29.721595745929804
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,29.48,29.721595745929804
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,29.24,29.721595745929804
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,29.73,29.721595745929804
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,29.43,29.721595745929804
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,29.26,29.721595745929804
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,21.91,22.714900028100374
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,22.19,22.714900028100374
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,22.37,22.714900028100374
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,22.83,22.714900028100374
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,21.59,22.714900028100374
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,2,22.71,22.714900028100374
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,29.82,29.685410293029232
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,29.48,29.685410293029232
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,29.24,29.685410293029232
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,29.73,29.685410293029232
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,29.43,29.685410293029232
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,29.26,29.685410293029232
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,21.91,22.71652664920452
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,22.19,22.71652664920452
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,22.37,22.71652664920452
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,22.83,22.71652664920452
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,21.59,22.71652664920452
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,2,22.71,22.71652664920452
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,29.82,29.67144903570786
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,29.48,29.67144903570786
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,29.24,29.67144903570786
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,29.73,29.67144903570786
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,29.43,29.67144903570786
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,29.26,29.67144903570786
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,21.91,22.716325411300055
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,22.19,22.716325411300055
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,22.37,22.716325411300055
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,22.83,22.716325411300055
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,21.59,22.716325411300055
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,2,22.71,22.716325411300055
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,29.82,29.789015074780213
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,29.48,29.789015074780213
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,29.24,29.789015074780213
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,29.73,29.789015074780213
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,29.43,29.789015074780213
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,29.26,29.789015074780213
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,21.91,22.767251694463944
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,22.19,22.767251694463944
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,22.37,22.767251694463944
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,22.83,22.767251694463944
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,21.59,22.767251694463944
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,2,22.71,22.767251694463944
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,29.82,29.678051380157314
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,29.48,29.678051380157314
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,29.24,29.678051380157314
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,29.73,29.678051380157314
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,29.43,29.678051380157314
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,29.26,29.678051380157314
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,21.91,22.687664714268685
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,22.19,22.687664714268685
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,22.37,22.687664714268685
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,22.83,22.687664714268685
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,21.59,22.687664714268685
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,2,22.71,22.687664714268685
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,3,31.41,29.85319881478434
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,3,24.39,25.01094845783798
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,3,31.41,29.875613444252746
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,3,24.39,24.883124213666086
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,3,31.41,29.69409766965571
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,3,24.39,24.921119380023622
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,3,31.41,30.074834130946314
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,3,24.39,24.381803865296607
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,3,31.41,29.677598300798646
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,3,24.39,25.28261027476405
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,4,28.82,29.541299609706666
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,4,24.27,22.379461514043275
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,4,28.82,29.580278879390576
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,4,24.27,22.33378085444305
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,4,28.82,29.593251063956153
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,4,24.27,22.37614305725089
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,4,28.82,29.579535287559406
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,4,24.27,22.422091205909563
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,4,28.82,29.583845870465158
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,4,24.27,22.336012833999398
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,5,28.91,28.420180992285548
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,5,21.26,21.288086988509036
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,5,28.91,28.34528232656256
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,5,21.26,21.322921905503424
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,5,28.91,28.38442884709435
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,5,21.26,21.37172795064882
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,5,28.91,28.342945744326077
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,5,21.26,21.533914933851236
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,5,28.91,28.36052030657326
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,5,21.26,21.36876239937379
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,6,27.89,28.1269313454903
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,6,20.2,20.981357840806538
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,6,27.89,27.99309589630496
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,6,20.2,20.870991782149815
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,6,27.89,27.965054140027714
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,6,20.2,20.91063159386396
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,6,27.89,27.90057971185898
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,6,20.2,21.077136155175296
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,6,27.89,28.00111934373185
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,6,20.2,21.02230268637597
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,7,29.36,30.413156484258444
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,7,24.55,23.27475061205201
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,7,29.36,30.462035318241163
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,7,24.55,23.298014692756958
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,7,29.36,30.293362220126784
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,7,24.55,23.3414111644133
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,7,29.36,30.31522438532882
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,7,24.55,23.429951366402243
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,7,29.36,30.453175499997858
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,7,24.55,23.255779496864236
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,8,29.0,28.80898302422619
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,8,21.64,21.534471504980782
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,8,29.0,28.719221985123326
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,8,21.64,21.485629488871044
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,8,29.0,28.544425078066368
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,8,21.64,21.43290902822303
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,8,29.0,28.647183126974507
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,8,21.64,21.602278724374862
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,8,29.0,28.59606316562452
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,8,21.64,21.506868012484322
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,9,29.01,29.386690129144096
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,9,22.08,22.650468699770755
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,9,29.01,29.564216780057727
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,9,22.08,22.560435861577382
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,9,29.01,29.308329888429014
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,9,22.08,22.62148480183222
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,9,29.01,29.431392285554807
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,9,22.08,22.734085831522698
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,9,29.01,29.37676616150224
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,9,22.08,22.63567846817451
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,10,30.17,29.777710644561708
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,10,21.83,22.943691791694153
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,10,30.17,29.602087626844988
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,10,21.83,23.083566563477067
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,10,30.17,29.75445305427228
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,10,21.83,22.933672377188564
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,10,30.17,29.868718303105837
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,10,21.83,22.88329123030406
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,10,30.17,29.777275897888117
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,10,21.83,22.963578074871506
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,11,29.83,30.208658537010933
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,11,25.33,23.506826143510384
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,11,29.83,30.245053678367842
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,11,25.33,23.495007324327542
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,11,29.83,30.399614980979763
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,11,25.33,23.399126258696054
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,11,29.83,30.289612305985113
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,11,25.33,23.455919086803824
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,11,29.83,30.393239685279262
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,11,25.33,23.45085873679778
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,12,29.61,27.920963486450418
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,12,23.01,23.416109566214512
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,12,29.61,27.96767851399056
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,12,23.01,23.570232499369137
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,12,29.61,29.561481682897114
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,12,23.01,24.556001183791338
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,12,29.61,28.660493167409616
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,12,23.01,23.431843865485696
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,12,29.61,29.28267757378928
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,12,23.01,23.87932216175911
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,13,29.29,28.376534317838324
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,13,21.64,21.266007362085908
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,13,29.29,28.18801815388232
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,13,21.64,21.384702056952325
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,13,29.29,28.29530098546569
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,13,21.64,21.277089905242274
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,13,29.29,28.392644975217195
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,13,21.64,21.226175386272843
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,13,29.29,28.198835603300253
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,13,21.64,21.302874885695857
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,14,29.86,30.697369812460803
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,14,23.71,23.77791740129484
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,14,29.86,30.59099447482288
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,14,23.71,23.906605647039136
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,14,29.86,30.6089461336604
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,14,23.71,23.81584713383905
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,14,29.86,30.652428272718183
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,14,23.71,23.908088356008008
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,14,29.86,30.697013023152948
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,14,23.71,23.755298220612488
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,15,29.65,29.81469350495071
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2026,15,23.63,24.039109407849043
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,15,29.65,30.148180189872953
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2027,15,23.63,23.652723937249817
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,15,29.65,29.942646363191454
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2028,15,23.63,23.845473009298658
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,15,29.65,29.737816027410034
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2029,15,23.63,23.616897833867988
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,15,29.65,29.86702903937872
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,HHV_MJkg,2030,15,23.63,23.99704290168133
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,1,29.85,28.530743088481323
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,1,20.63,21.585135882023643
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,1,29.85,28.552487646341213
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,1,20.63,21.609808092639707
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,1,29.85,28.621571749455825
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,1,20.63,21.497051567496236
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,1,29.85,28.63585639545331
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,1,20.63,21.702946951295363
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,1,29.85,28.436354959075356
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,1,20.63,21.593552415633397
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,29.82,29.63234199354431
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,29.48,29.63234199354431
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,29.24,29.63234199354431
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,29.73,29.63234199354431
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,29.43,29.63234199354431
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,29.26,29.63234199354431
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,21.91,22.770587104273766
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,22.19,22.770587104273766
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,22.37,22.770587104273766
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,22.83,22.770587104273766
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,21.59,22.770587104273766
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,2,22.71,22.770587104273766
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,29.82,29.730677756227983
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,29.48,29.730677756227983
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,29.24,29.730677756227983
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,29.73,29.730677756227983
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,29.43,29.730677756227983
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,29.26,29.730677756227983
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,21.91,22.791182829845617
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,22.19,22.791182829845617
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,22.37,22.791182829845617
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,22.83,22.791182829845617
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,21.59,22.791182829845617
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,2,22.71,22.791182829845617
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,29.82,29.627368119250256
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,29.48,29.627368119250256
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,29.24,29.627368119250256
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,29.73,29.627368119250256
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,29.43,29.627368119250256
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,29.26,29.627368119250256
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,21.91,22.715714508196186
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,22.19,22.715714508196186
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,22.37,22.715714508196186
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,22.83,22.715714508196186
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,21.59,22.715714508196186
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,2,22.71,22.715714508196186
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,29.82,29.67597263637982
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,29.48,29.67597263637982
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,29.24,29.67597263637982
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,29.73,29.67597263637982
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,29.43,29.67597263637982
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,29.26,29.67597263637982
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,21.91,22.64344753085514
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,22.19,22.64344753085514
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,22.37,22.64344753085514
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,22.83,22.64344753085514
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,21.59,22.64344753085514
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,2,22.71,22.64344753085514
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,29.82,29.687374892111947
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,29.48,29.687374892111947
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,29.24,29.687374892111947
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,29.73,29.687374892111947
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,29.43,29.687374892111947
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,29.26,29.687374892111947
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,21.91,22.75864386968377
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,22.19,22.75864386968377
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,22.37,22.75864386968377
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,22.83,22.75864386968377
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,21.59,22.75864386968377
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,2,22.71,22.75864386968377
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,3,31.41,29.857274372128494
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,3,24.39,25.443064246035675
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,3,31.41,29.620518896108152
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,3,24.39,25.495221771931643
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,3,31.41,29.699933563501023
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,3,24.39,25.593210516427515
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,3,31.41,29.48704073876973
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,3,24.39,25.40058837721517
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,3,31.41,29.606830118326293
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,3,24.39,25.085044192426267
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,4,28.82,29.53099021799929
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,4,24.27,22.32354239403207
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,4,28.82,29.63120264466009
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,4,24.27,22.401968924617403
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,4,28.82,29.631302505174624
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,4,24.27,22.30845401332825
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,4,28.82,29.644883094576073
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,4,24.27,22.410448036457915
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,4,28.82,29.554423698770496
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,4,24.27,22.365943254244925
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,5,28.91,28.378041757006223
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,5,21.26,21.383443444343175
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,5,28.91,28.471621723338988
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,5,21.26,21.252436210326863
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,5,28.91,28.4911656046886
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,5,21.26,21.169131551255596
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,5,28.91,28.432327046220866
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,5,21.26,21.278419493474512
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,5,28.91,28.38760766661746
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,5,21.26,21.349601241436456
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,6,27.89,28.066461929070364
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,6,20.2,21.169151076913757
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,6,27.89,28.038315354523043
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,6,20.2,20.922908979424825
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,6,27.89,28.263452572544594
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,6,20.2,21.111783594217208
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,6,27.89,28.022266907467493
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,6,20.2,20.943196304464372
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,6,27.89,28.06671646390205
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,6,20.2,20.863539964208286
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,7,29.36,30.46159600397346
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,7,24.55,23.39310002400102
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,7,29.36,30.263301154363973
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,7,24.55,23.364137290825536
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,7,29.36,30.240821067781766
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,7,24.55,23.237052699809343
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,7,29.36,30.177656928068046
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,7,24.55,23.13690969752748
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,7,29.36,30.492532494141763
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,7,24.55,23.311807540244512
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,8,29.0,28.671216385406453
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,8,21.64,21.567239528950935
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,8,29.0,28.594891364457713
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,8,21.64,21.325171982325216
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,8,29.0,28.742385331300643
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,8,21.64,21.374822895520524
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,8,29.0,28.486437501820035
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,8,21.64,21.422498971627647
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,8,29.0,28.64623298120635
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,8,21.64,21.482655473739925
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,9,29.01,29.36689257994348
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,9,22.08,22.496701652228055
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,9,29.01,29.182092538965932
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,9,22.08,22.581977563671522
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,9,29.01,29.176541456769286
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,9,22.08,22.555251997919214
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,9,29.01,29.27343658379762
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,9,22.08,22.496690631782204
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,9,29.01,29.442793747591164
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,9,22.08,22.667434759203438
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,10,30.17,29.724118699342476
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,10,21.83,22.866698345006597
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,10,30.17,29.738793943360772
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,10,21.83,22.84929053325299
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,10,30.17,29.80684863609406
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,10,21.83,22.915677986147852
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,10,30.17,29.775985782382488
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,10,21.83,22.927816624771612
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,10,30.17,29.775291044913224
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,10,21.83,22.945926429372513
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,11,29.83,30.284550289347866
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,11,25.33,23.412035882947784
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,11,29.83,30.326151637542267
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,11,25.33,23.505529941552926
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,11,29.83,30.311093960802225
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,11,25.33,23.455860775746785
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,11,29.83,30.39722331380096
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,11,25.33,23.461808441506534
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,11,29.83,30.293845791069344
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,11,25.33,23.556140386401253
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,12,29.61,29.02813279278132
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,12,23.01,24.0005137871845
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,12,29.61,28.65444601650812
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,12,23.01,24.288088561706815
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,12,29.61,29.847688852273844
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,12,23.01,23.444313003592647
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,12,29.61,29.890428915671993
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,12,23.01,24.792049871206167
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,12,29.61,27.847303034016264
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,12,23.01,23.427243889078383
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,13,29.29,28.245664612580903
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,13,21.64,21.330254181232156
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,13,29.29,28.301727307842697
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,13,21.64,21.335025828294285
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,13,29.29,28.46227129320645
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,13,21.64,21.285376394279623
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,13,29.29,28.25655140167712
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,13,21.64,21.364600464558386
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,13,29.29,28.301059196695665
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,13,21.64,21.266759921989234
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,14,29.86,30.517543536094813
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,14,23.71,23.923638922006997
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,14,29.86,30.653306771206438
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,14,23.71,23.846461352621656
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,14,29.86,30.520913576319966
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,14,23.71,23.790527005293452
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,14,29.86,30.671991002687506
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,14,23.71,23.66963000887749
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,14,29.86,30.71680159800732
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,14,23.71,23.893845428868588
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,15,29.65,30.080791177069486
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2026,15,23.63,23.709401870191755
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,15,29.65,29.83158888217396
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2027,15,23.63,23.798855787076793
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,15,29.65,29.85180811188469
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2028,15,23.63,24.062335360464907
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,15,29.65,29.985950912882572
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2029,15,23.63,23.989429886259174
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,15,29.65,29.807760984127338
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,HHV_MJkg,2030,15,23.63,23.83748360226271
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,1,29.85,28.527759710692372
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,1,20.63,21.597615795322326
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,1,29.85,28.59125457647291
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,1,20.63,21.60317480328237
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,1,29.85,28.611858949411893
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,1,20.63,21.521748097927425
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,1,29.85,28.589965722526628
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,1,20.63,21.652597055708693
+CNS_01,C01,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,1,29.85,28.573453698957184
+DPS_01,C01,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,1,20.63,21.564739600592084
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,29.82,29.636915402936264
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,29.48,29.636915402936264
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,29.24,29.636915402936264
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,29.73,29.636915402936264
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,29.43,29.636915402936264
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,29.26,29.636915402936264
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,21.91,22.77566284211222
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,22.19,22.77566284211222
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,22.37,22.77566284211222
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,22.83,22.77566284211222
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,21.59,22.77566284211222
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,2,22.71,22.77566284211222
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,29.82,29.728750990891694
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,29.48,29.728750990891694
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,29.24,29.728750990891694
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,29.73,29.728750990891694
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,29.43,29.728750990891694
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,29.26,29.728750990891694
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,21.91,22.790337535770878
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,22.19,22.790337535770878
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,22.37,22.790337535770878
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,22.83,22.790337535770878
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,21.59,22.790337535770878
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,2,22.71,22.790337535770878
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,29.82,29.602280223999298
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,29.48,29.602280223999298
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,29.24,29.602280223999298
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,29.73,29.602280223999298
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,29.43,29.602280223999298
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,29.26,29.602280223999298
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,21.91,22.71755094545841
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,22.19,22.71755094545841
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,22.37,22.71755094545841
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,22.83,22.71755094545841
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,21.59,22.71755094545841
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,2,22.71,22.71755094545841
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,29.82,29.65695559987857
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,29.48,29.65695559987857
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,29.24,29.65695559987857
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,29.73,29.65695559987857
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,29.43,29.65695559987857
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,29.26,29.65695559987857
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,21.91,22.656071606860365
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,22.19,22.656071606860365
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,22.37,22.656071606860365
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,22.83,22.656071606860365
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,21.59,22.656071606860365
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,2,22.71,22.656071606860365
+CNS_02,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,29.82,29.591549388191922
+CNS_03,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,29.48,29.591549388191922
+CNS_10,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,29.24,29.591549388191922
+CNS_13,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,29.73,29.591549388191922
+CNS_14,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,29.43,29.591549388191922
+CNS_17,C02,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,29.26,29.591549388191922
+DPS_02,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,21.91,22.715104303633154
+DPS_03,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,22.19,22.715104303633154
+DPS_10,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,22.37,22.715104303633154
+DPS_13,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,22.83,22.715104303633154
+DPS_14,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,21.59,22.715104303633154
+DPS_17,C02,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,2,22.71,22.715104303633154
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,3,31.41,29.73273850425479
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,3,24.39,25.4856446239653
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,3,31.41,29.652401235719275
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,3,24.39,25.494030143257913
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,3,31.41,29.705812203774325
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,3,24.39,25.550236858257755
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,3,31.41,29.58397199179941
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,3,24.39,25.382273502438316
+CNS_04,C03,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,3,31.41,29.754093648603455
+DPS_04,C03,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,3,24.39,25.12992788757633
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,4,28.82,29.524284468612176
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,4,24.27,22.32208403639647
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,4,28.82,29.624361848384154
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,4,24.27,22.39994097073063
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,4,28.82,29.620764342240356
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,4,24.27,22.328508746310398
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,4,28.82,29.629289780675535
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,4,24.27,22.38894163565692
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,4,28.82,29.557478667858895
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,4,24.27,22.340060082098667
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,5,28.91,28.462504961280914
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,5,21.26,21.24746546367896
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,5,28.91,28.52463919879807
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,5,21.26,21.10410098834471
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,5,28.91,28.396858366038924
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,5,21.26,21.0052592869651
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,5,28.91,28.52745793494659
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,5,21.26,21.33653050280735
+CNS_06,C05,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,5,28.91,28.380085830631835
+DPS_06,C05,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,5,21.26,20.9820205119958
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,6,27.89,28.21939670240445
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,6,20.2,20.924569851908508
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,6,27.89,28.235322032321665
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,6,20.2,20.93304459821249
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,6,27.89,28.34598970919153
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,6,20.2,20.907388428277972
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,6,27.89,28.16396361092278
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,6,20.2,20.830346846101452
+CNS_07,C06,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,6,27.89,28.23924016256089
+DPS_07,C06,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,6,20.2,20.68757078224525
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,7,29.36,30.463181291179637
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,7,24.55,23.384243319188137
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,7,29.36,30.268808077545252
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,7,24.55,23.36337892528426
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,7,29.36,30.24811947988241
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,7,24.55,23.20772869621922
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,7,29.36,30.203549098740282
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,7,24.55,23.134503703597996
+CNS_08,C07,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,7,29.36,30.409458829764073
+DPS_08,C07,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,7,24.55,23.325536981757274
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,8,29.0,28.677120874924555
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,8,21.64,21.57196863300113
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,8,29.0,28.633109696296412
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,8,21.64,21.379879459673194
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,8,29.0,28.735519547843325
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,8,21.64,21.467360649334722
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,8,29.0,28.576755957622883
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,8,21.64,21.52991628556128
+CNS_09,C08,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,8,29.0,28.744780156913457
+DPS_09,C08,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,8,21.64,21.43826529618957
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,9,29.01,29.365856118502624
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,9,22.08,22.494045327920908
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,9,29.01,29.173235723683895
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,9,22.08,22.55374519223357
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,9,29.01,29.171258898966563
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,9,22.08,22.51501505053856
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,9,29.01,29.2858612890768
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,9,22.08,22.47174710059982
+CNS_11,C09,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,9,29.01,29.45315987518956
+DPS_11,C09,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,9,22.08,22.66174667853755
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,10,30.17,29.709604772209826
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,10,21.83,22.865330964413804
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,10,30.17,29.776294884475924
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,10,21.83,22.845201457750203
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,10,30.17,29.77224445318491
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,10,21.83,22.953516768073204
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,10,30.17,29.764530392710977
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,10,21.83,22.838262428419082
+CNS_12,C10,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,10,30.17,29.76274051168963
+DPS_12,C10,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,10,21.83,22.96262003639658
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,11,29.83,30.305811638647004
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,11,25.33,23.450856293017026
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,11,29.83,30.347858475351373
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,11,25.33,23.566106069442263
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,11,29.83,30.285110229634025
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,11,25.33,23.53184280751503
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,11,29.83,30.361937137891225
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,11,25.33,23.524125867872762
+CNS_15,C11,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,11,29.83,30.263198723849015
+DPS_15,C11,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,11,25.33,23.59247653650601
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,12,29.61,29.00197917226161
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,12,23.01,23.836726378894
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,12,29.61,28.99530051401594
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,12,23.01,24.93706294732005
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,12,29.61,29.882828694706642
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,12,23.01,23.824246282568943
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,12,29.61,29.963928755850347
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,12,23.01,24.15204509977101
+CNS_16,C12,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,12,29.61,29.731877101046305
+DPS_16,C12,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,12,23.01,23.216491205224383
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,13,29.29,28.255145419414433
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,13,21.64,21.32383425021748
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,13,29.29,28.299037748895493
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,13,21.64,21.287682476812716
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,13,29.29,28.44226005840549
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,13,21.64,21.36661468144926
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,13,29.29,28.188142471049225
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,13,21.64,21.355052574702036
+CNS_18,C13,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,13,29.29,28.307930139644725
+DPS_18,C13,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,13,21.64,21.253021818582518
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,14,29.86,30.50743615475647
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,14,23.71,23.91562698296437
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,14,29.86,30.66292353976675
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,14,23.71,23.87532170967875
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,14,29.86,30.54644567895859
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,14,23.71,23.80719338527852
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,14,29.86,30.71028093963396
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,14,23.71,23.80138742132554
+CNS_19,C14,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,14,29.86,30.444942490129982
+DPS_19,C14,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,14,23.71,23.965349893196667
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,15,29.65,30.088665255692078
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2026,15,23.63,23.71463382577698
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,15,29.65,29.813888612977077
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2027,15,23.63,23.791366199114606
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,15,29.65,29.91210921657281
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2028,15,23.63,23.972050204643082
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,15,29.65,29.934646371752066
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2029,15,23.63,24.057122966297634
+CNS_20,C15,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,15,29.65,30.00043463248657
+DPS_20,C15,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,HHV_MJkg,2030,15,23.63,23.788317661873798
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,1,1.77,1.7585366719590505
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,1,1.31,1.3794335831304556
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,1,1.77,1.811100327540545
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,1,1.31,1.4121479960673082
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,1,1.77,1.8223875462748713
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,1,1.31,1.420880504633031
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,1,1.77,1.7514068618355532
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,1,1.31,1.420120275662575
+CNS_01,C01,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,1,1.77,1.7898366661275888
+DPS_01,C01,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,1,1.31,1.3559528296328323
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.98,1.9835804329509275
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.97,1.9835804329509275
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,2.0,1.9835804329509275
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,2.0,1.9835804329509275
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.99,1.9835804329509275
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,2.03,1.9835804329509275
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.48,1.572806373117466
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.78,1.572806373117466
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.68,1.572806373117466
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.64,1.572806373117466
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.64,1.572806373117466
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,2,1.61,1.572806373117466
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.98,2.0278454345920798
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.97,2.0278454345920798
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,2.0,2.0278454345920798
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,2.0,2.0278454345920798
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.99,2.0278454345920798
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,2.03,2.0278454345920798
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.48,1.6517699895122124
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.78,1.6517699895122124
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.68,1.6517699895122124
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.64,1.6517699895122124
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.64,1.6517699895122124
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,2,1.61,1.6517699895122124
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.98,1.9732005277890323
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.97,1.9732005277890323
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,2.0,1.9732005277890323
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,2.0,1.9732005277890323
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.99,1.9732005277890323
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,2.03,1.9732005277890323
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.48,1.5908460645359157
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.78,1.5908460645359157
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.68,1.5908460645359157
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.64,1.5908460645359157
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.64,1.5908460645359157
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,2,1.61,1.5908460645359157
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.98,1.9945999627072508
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.97,1.9945999627072508
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,2.0,1.9945999627072508
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,2.0,1.9945999627072508
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.99,1.9945999627072508
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,2.03,1.9945999627072508
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.48,1.628206049317539
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.78,1.628206049317539
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.68,1.628206049317539
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.64,1.628206049317539
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.64,1.628206049317539
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,2,1.61,1.628206049317539
+CNS_02,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.98,1.9193068637139374
+CNS_03,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.97,1.9193068637139374
+CNS_10,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,2.0,1.9193068637139374
+CNS_13,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,2.0,1.9193068637139374
+CNS_14,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.99,1.9193068637139374
+CNS_17,C02,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,2.03,1.9193068637139374
+DPS_02,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.48,1.5837676589009753
+DPS_03,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.78,1.5837676589009753
+DPS_10,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.68,1.5837676589009753
+DPS_13,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.64,1.5837676589009753
+DPS_14,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.64,1.5837676589009753
+DPS_17,C02,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,2,1.61,1.5837676589009753
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,3,2.2,2.2471833679356474
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,3,2.05,1.972538940064345
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,3,2.2,2.284282352497602
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,3,2.05,2.1094584492779167
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,3,2.2,2.236118299071112
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,3,2.05,2.008473827546425
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,3,2.2,2.2718980046786417
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,3,2.05,1.9911794233565827
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,3,2.2,2.187672009631348
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,3,2.05,2.06469429708834
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,4,1.67,1.9287864465575564
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,4,1.95,1.523729075317233
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,4,1.67,1.9035945989231402
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,4,1.95,1.546784834218366
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,4,1.67,1.9685737378841606
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,4,1.95,1.625238573105695
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,4,1.67,1.9595650002626805
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,4,1.95,1.556339013476391
+CNS_05,C04,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,4,1.67,1.9235734881502835
+DPS_05,C04,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,4,1.95,1.5682134587102965
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,5,1.66,1.729901802788571
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,5,1.04,1.537571370183013
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,5,1.66,1.7848753843952188
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,5,1.04,1.5584566687722223
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,5,1.66,1.780962075136824
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,5,1.04,1.5679469617262727
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,5,1.66,1.705011289668711
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,5,1.04,1.5097802767512307
+CNS_06,C05,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,5,1.66,1.793363180561519
+DPS_06,C05,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,5,1.04,1.5127498188084851
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,6,1.78,1.6735321815904711
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,6,1.32,1.1842909081430761
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,6,1.78,1.5497548377052586
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,6,1.32,1.128986175044432
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,6,1.78,1.6198189924425308
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,6,1.32,1.1633589609155655
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,6,1.78,1.605995004731205
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,6,1.32,1.251227015235569
+CNS_07,C06,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,6,1.78,1.6768467797080173
+DPS_07,C06,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,6,1.32,1.1505282749134003
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,7,2.32,2.17771413279368
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,7,1.87,1.871817514333092
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,7,2.32,2.1076435047749396
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,7,1.87,1.7959702400953217
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,7,2.32,2.1331980831489674
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,7,1.87,1.841428992669075
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,7,2.32,2.193400227121033
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,7,1.87,1.9136221058896028
+CNS_08,C07,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,7,2.32,2.15945484440864
+DPS_08,C07,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,7,1.87,1.8120364887691196
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,8,1.99,1.7959398074980635
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,8,1.43,1.4330017732094011
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,8,1.99,1.7773750838560636
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,8,1.43,1.3520674186074213
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,8,1.99,1.854632803998075
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,8,1.43,1.4951902669202097
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,8,1.99,1.8439909855630383
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,8,1.43,1.476471675459226
+CNS_09,C08,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,8,1.99,1.8426018980071164
+DPS_09,C08,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,8,1.43,1.4561090686541394
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,9,1.99,1.9680353125906365
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,9,1.62,1.619750187834692
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,9,1.99,1.8241667699751023
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,9,1.62,1.5101908064345217
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,9,1.99,1.9406011202011801
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,9,1.62,1.5939840620093209
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,9,1.99,1.8499699549667525
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,9,1.62,1.6350734748670488
+CNS_11,C09,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,9,1.99,1.973760721706218
+DPS_11,C09,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,9,1.62,1.6126466515611648
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,10,1.98,2.0693439897304704
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,10,1.4,1.7497935533815177
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,10,1.98,2.022044750437507
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,10,1.4,1.6911753552858635
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,10,1.98,2.036650864165257
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,10,1.4,1.6932264707714022
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,10,1.98,2.0559145871997977
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,10,1.4,1.6840783732593139
+CNS_12,C10,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,10,1.98,2.017707005027796
+DPS_12,C10,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,10,1.4,1.7300191565098506
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,11,2.33,2.012302432819068
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,11,1.99,1.8800991591415055
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,11,2.33,1.9766479782276107
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,11,1.99,1.8533028975260764
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,11,2.33,2.002222300165316
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,11,1.99,1.8346932199847528
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,11,2.33,2.0378464937169243
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,11,1.99,1.8454817518400803
+CNS_15,C11,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,11,2.33,1.889372122584285
+DPS_15,C11,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,11,1.99,1.813263544398064
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,12,1.99,2.06265720561644
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,12,1.58,1.7327624779505877
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,12,1.99,2.0843591832308954
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,12,1.58,1.733962699720087
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,12,1.99,2.124536516630382
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,12,1.58,1.8052544367006431
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,12,1.99,2.0471666309073058
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,12,1.58,1.7843127124369123
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,12,1.99,2.186934906871505
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,12,1.58,1.8339530759620337
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,13,1.91,1.8314349547012116
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,13,1.38,1.3527062182072556
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,13,1.91,1.84299951781675
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,13,1.38,1.4172193943434792
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,13,1.91,1.7671521265350079
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,13,1.38,1.3661548168673525
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,13,1.91,1.7663145025642268
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,13,1.38,1.3564795767878508
+CNS_18,C13,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,13,1.91,1.849853517362709
+DPS_18,C13,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,13,1.38,1.3814866022563617
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,14,2.17,2.333782876681142
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,14,1.85,1.9744543371400525
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,14,2.17,2.2686065088835132
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,14,1.85,1.7675432770177597
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,14,2.17,2.3831269191645275
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,14,1.85,1.8960547566913766
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,14,2.17,2.21903755238174
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,14,1.85,1.8384252890379091
+CNS_19,C14,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,14,2.17,2.295983281253149
+DPS_19,C14,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,14,1.85,1.6628783803380358
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,15,1.93,2.1367357997228122
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,15,1.83,1.907597256142493
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,15,1.93,2.0816560581480954
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,15,1.83,1.8896793067849524
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,15,1.93,2.087670902666818
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,15,1.83,1.8747371005991704
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,15,1.93,2.111911726616729
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,15,1.83,1.8543719157439205
+CNS_20,C15,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,15,1.93,2.0999474254067745
+DPS_20,C15,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,15,1.83,1.932376129237138
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,1,1.77,1.7588007616096255
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,1,1.31,1.3738411281186702
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,1,1.77,1.7626932669719044
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,1,1.31,1.3779386987381173
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,1,1.77,1.7611563936287973
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,1,1.31,1.3199401425527018
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,1,1.77,1.784263327758347
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,1,1.31,1.3130712587141424
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,1,1.77,1.777549864589386
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,1,1.31,1.3562078255947598
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.98,2.0057340772671064
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.97,2.0057340772671064
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,2.0,2.0057340772671064
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,2.0,2.0057340772671064
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.99,2.0057340772671064
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,2.03,2.0057340772671064
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.48,1.6093062136479672
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.78,1.6093062136479672
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.68,1.6093062136479672
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.64,1.6093062136479672
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.64,1.6093062136479672
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,2,1.61,1.6093062136479672
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.98,1.9630376126562643
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.97,1.9630376126562643
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,2.0,1.9630376126562643
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,2.0,1.9630376126562643
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.99,1.9630376126562643
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,2.03,1.9630376126562643
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.48,1.5744527251015736
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.78,1.5744527251015736
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.68,1.5744527251015736
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.64,1.5744527251015736
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.64,1.5744527251015736
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,2,1.61,1.5744527251015736
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.98,1.977522914685762
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.97,1.977522914685762
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,2.0,1.977522914685762
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,2.0,1.977522914685762
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.99,1.977522914685762
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,2.03,1.977522914685762
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.48,1.6087574843001302
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.78,1.6087574843001302
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.68,1.6087574843001302
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.64,1.6087574843001302
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.64,1.6087574843001302
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,2,1.61,1.6087574843001302
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.98,1.9341828567952013
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.97,1.9341828567952013
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,2.0,1.9341828567952013
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,2.0,1.9341828567952013
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.99,1.9341828567952013
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,2.03,1.9341828567952013
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.48,1.5649844069999788
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.78,1.5649844069999788
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.68,1.5649844069999788
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.64,1.5649844069999788
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.64,1.5649844069999788
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,2,1.61,1.5649844069999788
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.98,2.017408554139816
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.97,2.017408554139816
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,2.0,2.017408554139816
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,2.0,2.017408554139816
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.99,2.017408554139816
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,2.03,2.017408554139816
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.48,1.6176301418161998
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.78,1.6176301418161998
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.68,1.6176301418161998
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.64,1.6176301418161998
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.64,1.6176301418161998
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,2,1.61,1.6176301418161998
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,3,2.2,2.268410345691209
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,3,2.05,2.1071227157725363
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,3,2.2,2.1890970352104686
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,3,2.05,2.04338320754817
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,3,2.2,2.201503205957387
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,3,2.05,2.0527090301524504
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,3,2.2,2.1907748068154107
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,3,2.05,1.9880408346632423
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,3,2.2,2.1937117997838755
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,3,2.05,2.056506263377335
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,4,1.67,1.9140965540208528
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,4,1.95,1.540906171995528
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,4,1.67,1.975470149623803
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,4,1.95,1.5876629640140867
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,4,1.67,1.9631190277240287
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,4,1.95,1.5856057175964564
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,4,1.67,1.9981790891132063
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,4,1.95,1.6259120311252822
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,4,1.67,1.909197969153805
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,4,1.95,1.5504871445227757
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,5,1.66,1.8360257194375982
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,5,1.04,1.5648326330859452
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,5,1.66,1.8168076016400867
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,5,1.04,1.577309647921187
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,5,1.66,1.8761563956522784
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,5,1.04,1.5523726167538705
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,5,1.66,1.7490304970013515
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,5,1.04,1.5147037057308648
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,5,1.66,1.8120293599160344
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,5,1.04,1.5828986666102902
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,6,1.78,1.613423039687006
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,6,1.32,1.1418437811344613
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,6,1.78,1.6602425017183986
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,6,1.32,1.1916240135378777
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,6,1.78,1.6967103000629251
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,6,1.32,1.2146232123657295
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,6,1.78,1.7338295653109093
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,6,1.32,1.2099523588478203
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,6,1.78,1.572117678914765
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,6,1.32,1.10823836563709
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,7,2.32,2.066386396600275
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,7,1.87,1.8246354151906878
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,7,2.32,2.1146481996625557
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,7,1.87,1.8336934177464819
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,7,2.32,2.1838330280036606
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,7,1.87,1.8619185601968111
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,7,2.32,2.2192261160718063
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,7,1.87,1.9067866537027496
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,7,2.32,2.1192924488666574
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,7,1.87,1.793169085981658
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,8,1.99,1.8475848131242885
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,8,1.43,1.515225102797399
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,8,1.99,1.8469118818221533
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,8,1.43,1.4703032205634077
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,8,1.99,1.8610862187477824
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,8,1.43,1.4853935350496732
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,8,1.99,1.8460960594001938
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,8,1.43,1.4516652176573133
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,8,1.99,1.7583590082983365
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,8,1.43,1.371176139964876
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,9,1.99,1.9073627527858106
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,9,1.62,1.5511584053665073
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,9,1.99,1.926756215957383
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,9,1.62,1.5448227174121043
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,9,1.99,1.910933741221792
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,9,1.62,1.5581084857458807
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,9,1.99,1.9853292951937267
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,9,1.62,1.6162592199321484
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,9,1.99,1.9313600435803104
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,9,1.62,1.5863793385620846
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,10,1.98,2.073315750140591
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,10,1.4,1.761551578778993
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,10,1.98,1.965995062776397
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,10,1.4,1.6560754851120036
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,10,1.98,2.008854600544938
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,10,1.4,1.690922237001105
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,10,1.98,2.005661603908682
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,10,1.4,1.6681809615651264
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,10,1.98,2.08314866236973
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,10,1.4,1.7411195031482274
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,11,2.33,1.9932923653287402
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,11,1.99,1.8506609650827006
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,11,2.33,1.9672878456379013
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,11,1.99,1.8551011598337555
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,11,2.33,2.057975582118802
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,11,1.99,1.9295062236313192
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,11,2.33,2.0508724406172565
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,11,1.99,1.8945614190844784
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,11,2.33,1.979148744200356
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,11,1.99,1.7908342076598636
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,12,1.99,2.1882282071107926
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,12,1.58,1.859825252189206
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,12,1.99,2.1022639922413244
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,12,1.58,1.798012986009979
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,12,1.99,2.0776093059212832
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,12,1.58,1.7400415181941835
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,12,1.99,1.9955826389571245
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,12,1.58,1.6794126313870357
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,12,1.99,2.098893671838089
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,12,1.58,1.7441522910315257
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,13,1.91,1.8321492088785245
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,13,1.38,1.3910785808462782
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,13,1.91,1.797437573629093
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,13,1.38,1.3533341830359487
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,13,1.91,1.768952808704178
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,13,1.38,1.384634939358259
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,13,1.91,1.8010422680420255
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,13,1.38,1.3260252814024494
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,13,1.91,1.786567286839965
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,13,1.38,1.3542533585919885
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,14,2.17,2.2438861174130325
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,14,1.85,1.8397925407228968
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,14,2.17,2.3473725360701905
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,14,1.85,1.9357305956263493
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,14,2.17,2.2891659921439826
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,14,1.85,1.8166094061325353
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,14,2.17,2.3899278529692904
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,14,1.85,2.0058657853103243
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,14,2.17,2.281480582733436
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,14,1.85,1.8843929936543786
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,15,1.93,2.16612768284833
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2026,15,1.83,1.9412672523642334
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,15,1.93,2.1581649621185384
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2027,15,1.83,1.9834089302883544
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,15,1.93,2.1511633864455577
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2028,15,1.83,1.9815678927920546
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,15,1.93,2.15331881769353
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2029,15,1.83,1.9196556537085343
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,15,1.93,2.1231721653493576
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Exploratory MLP,MLP,Ash_pct,2030,15,1.83,1.912893604616686

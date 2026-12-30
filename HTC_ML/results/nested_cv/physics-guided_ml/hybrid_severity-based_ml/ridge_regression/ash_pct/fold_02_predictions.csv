@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.98,1.986306707692417
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.97,1.986306707692417
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,2.0,1.986306707692417
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,2.0,1.986306707692417
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.99,1.986306707692417
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,2.03,1.986306707692417
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.48,1.630795833247282
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.78,1.630795833247282
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.68,1.630795833247282
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.64,1.630795833247282
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.64,1.630795833247282
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.61,1.630795833247282

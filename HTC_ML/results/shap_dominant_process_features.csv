@@ -1,0 +1,7 @@
+Target,Scope,Explanation,Model,Feature,N_Runs,N_Conditions,Mean_Absolute_SHAP,Mean_Signed_SHAP,Importance_pct,Rank
+Ash_pct,CNS,Within-feedstock background,Random Forest,Temperature_C,20,15,0.13042258129077844,0.00024132868502231287,61.68018015676591,1
+Ash_pct,DPS,Within-feedstock background,Random Forest,Temperature_C,20,15,0.20906633184549375,-0.008126094002027054,81.1247091678699,1
+HHV_MJkg,CNS,Within-feedstock background,Ridge Regression,Temperature_C,20,15,0.5028758850916989,-0.0022663507401571746,87.73661294724478,1
+HHV_MJkg,DPS,Within-feedstock background,Ridge Regression,Temperature_C,20,15,1.0628973939036308,0.0057831514427749775,80.74814747314038,1
+Yield_pct,CNS,Within-feedstock background,Gradient Boosting,Temperature_C,20,15,2.2259620592096323,0.03276692399760031,53.33027550315339,1
+Yield_pct,DPS,Within-feedstock background,Gradient Boosting,Temperature_C,20,15,4.638346220320254,-0.0011281129493337853,53.287457347595655,1

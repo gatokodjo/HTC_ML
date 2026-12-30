@@ -1,0 +1,7 @@
+Model,Hyperparameter_Combinations,Role,Monotonic_Support,Status
+Ridge Regression,6,Core ML,False,PASS
+Support Vector Regression,24,Core ML,False,PASS
+Gaussian Process Regression,18,Core ML,False,PASS
+Random Forest,12,Core ML,True,PASS
+Gradient Boosting,16,Core ML,True,PASS
+Response Surface Methodology,1,Statistical reference,False,PASS

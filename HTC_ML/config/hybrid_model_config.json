@@ -1,0 +1,28 @@
+{
+    "approach": "Physics-guided ML",
+    "variant": "Hybrid severity-based ML",
+    "trend": "Feedstock-specific linear severity regression",
+    "trend_inputs": [
+        "Feedstock_DPS",
+        "X2_LogSeverity"
+    ],
+    "residual_inputs": [
+        "Feedstock_DPS",
+        "Temperature_C",
+        "Time_min",
+        "Biomass_Water_Ratio",
+        "X1_InvTemp_perK",
+        "X2_LogSeverity"
+    ],
+    "residual_models": [
+        "Ridge Regression",
+        "Support Vector Regression",
+        "Gaussian Process Regression",
+        "Random Forest",
+        "Gradient Boosting"
+    ],
+    "trend_reference": "Severity trend only",
+    "trend_fitting": "Within training folds",
+    "residual_fitting": "Within training folds",
+    "prediction": "Severity trend + ML residual correction"
+}

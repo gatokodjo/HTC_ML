@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 13,
+    "Held_Out_Condition": "C13",
+    "Best_Parameters": "{\"learning_rate\": 0.05, \"max_iter\": 50, \"max_leaf_nodes\": 3, \"min_samples_leaf\": 2}",
+    "Best_Inner_Balanced_MAE": 0.1564099815078005,
+    "Elapsed_Seconds": 4.639022588729858
+}

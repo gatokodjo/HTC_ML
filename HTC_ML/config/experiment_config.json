@@ -1,0 +1,117 @@
+{
+    "project": "HTC_ML",
+    "seed": 2026,
+    "device": "cpu",
+    "n_runs": 40,
+    "n_conditions": 15,
+    "feedstocks": [
+        "CNS",
+        "DPS"
+    ],
+    "targets": [
+        "Yield_pct",
+        "HHV_MJkg",
+        "Ash_pct"
+    ],
+    "target_units": {
+        "Yield_pct": "%",
+        "HHV_MJkg": "MJ/kg",
+        "Ash_pct": "%"
+    },
+    "feature_sets": {
+        "Conventional ML": [
+            "Feedstock_DPS",
+            "Temperature_C",
+            "Time_min",
+            "Biomass_Water_Ratio"
+        ],
+        "Physics as inputs (X1, X2)": [
+            "Feedstock_DPS",
+            "Temperature_C",
+            "Time_min",
+            "Biomass_Water_Ratio",
+            "X1_InvTemp_perK",
+            "X2_LogSeverity"
+        ],
+        "Physics-guided ML": [
+            "Feedstock_DPS",
+            "Temperature_C",
+            "Time_min",
+            "Biomass_Water_Ratio",
+            "X1_InvTemp_perK",
+            "X2_LogSeverity"
+        ]
+    },
+    "core_models": [
+        "Ridge Regression",
+        "Support Vector Regression",
+        "Gaussian Process Regression",
+        "Random Forest",
+        "Gradient Boosting"
+    ],
+    "reference_models": [
+        "Response Surface Methodology"
+    ],
+    "exploratory_models": [
+        "MLP",
+        "Physics-informed MLP"
+    ],
+    "neural_seeds": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+    ],
+    "monotonic_constraints": {
+        "Yield_pct": {
+            "Temperature_C": -1,
+            "Time_min": -1
+        },
+        "HHV_MJkg": {
+            "Temperature_C": 1,
+            "Time_min": 1
+        },
+        "Ash_pct": null
+    },
+    "enhanced_monotonic_constraints": {
+        "Yield_pct": [
+            0,
+            -1,
+            -1,
+            0,
+            1,
+            -1
+        ],
+        "HHV_MJkg": [
+            0,
+            1,
+            1,
+            0,
+            -1,
+            1
+        ],
+        "Ash_pct": null
+    },
+    "outer_cv": "LeaveOneGroupOut",
+    "inner_cv": "GroupKFold",
+    "inner_folds": 5,
+    "group_column": "Condition_ID",
+    "primary_selection_metric": "Condition-balanced MAE",
+    "evaluation_metrics": [
+        "MAE",
+        "RMSE",
+        "R2"
+    ],
+    "evaluation_scopes": [
+        "Combined",
+        "CNS",
+        "DPS"
+    ],
+    "physical_consistency_metric": "Monotonic violation rate",
+    "interpretability": "SHAP",
+    "targets_modelled_separately": true,
+    "replicate_policy": "Retain all experimental runs",
+    "training_weighting": "Equal weight per experimental run",
+    "preprocessing": "Fitted inside training folds only"
+}

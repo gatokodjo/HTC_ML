@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 4,
+    "Held_Out_Condition": "C04",
+    "Best_Parameters": "{\"weight_decay\": 0.001}",
+    "Mean_Inner_Balanced_MAE": 2.275866054420912,
+    "Elapsed_Seconds": 3.808600902557373
+}

@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,29.82,29.378757039684295
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,29.48,29.378757039684295
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,29.24,29.378757039684295
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,29.73,29.378757039684295
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,29.43,29.378757039684295
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,29.26,29.378757039684295
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,21.91,23.095849472435823
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,22.19,23.095849472435823
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,22.37,23.095849472435823
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,22.83,23.095849472435823
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,21.59,23.095849472435823
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,2,22.71,23.095849472435823

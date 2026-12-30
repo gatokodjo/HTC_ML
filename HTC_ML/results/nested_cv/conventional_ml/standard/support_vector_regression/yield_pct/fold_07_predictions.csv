@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_08,C07,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,7,66.05,63.90224884681702
+DPS_08,C07,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,7,60.55,65.26811733576625

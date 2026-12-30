@@ -1,0 +1,16 @@
+Outer_Fold,Held_Out_Condition,Best_Parameters,Best_Inner_Balanced_MAE,Elapsed_Seconds
+1,C01,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.551433152493014,3.372990131378174
+2,C02,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 4}",2.639017907054194,4.93286919593811
+3,C03,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 4}",2.361171159105139,3.5664963722229004
+4,C04,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 4}",2.7605673663391705,3.417895555496216
+5,C05,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.7434058594412285,3.537965774536133
+6,C06,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",2.596708808245434,5.197519779205322
+7,C07,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 4}",2.054431269441789,3.33898663520813
+8,C08,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 4}",2.725683401600301,3.274552583694458
+9,C09,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.703569705810153,3.3723392486572266
+10,C10,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.887677983725886,5.0616233348846436
+11,C11,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.6945082192576835,3.353490114212036
+12,C12,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 4}",2.503041042378366,3.285939931869507
+13,C13,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.9558408374821474,3.4836013317108154
+14,C14,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.560356878699354,5.008124351501465
+15,C15,"{""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",2.2330656326224085,3.32806134223938

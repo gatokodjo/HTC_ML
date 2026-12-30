@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_04,C03,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Yield_pct,3,60.975,60.55820261511859
+DPS_04,C03,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Yield_pct,3,54.5,53.94009670358843

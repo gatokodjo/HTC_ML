@@ -1,0 +1,10 @@
+Scope,Reference,Improved,Degraded,Unchanged,Total,Improved_pct
+CNS,Conventional ML,10,5,0,15,66.66666666666667
+CNS,Physics as inputs,12,3,0,15,80.0
+CNS,Severity reference,0,15,0,15,0.0
+Combined,Conventional ML,12,3,0,15,80.0
+Combined,Physics as inputs,13,2,0,15,86.66666666666667
+Combined,Severity reference,3,12,0,15,20.0
+DPS,Conventional ML,11,4,0,15,73.33333333333333
+DPS,Physics as inputs,10,5,0,15,66.66666666666667
+DPS,Severity reference,5,10,0,15,33.333333333333336

@@ -1,0 +1,16 @@
+Outer_Fold,Held_Out_Condition,Best_Parameters,Best_Inner_Balanced_MAE,Elapsed_Seconds
+1,C01,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 4}",0.1432085394875165,4.737020015716553
+2,C02,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",0.15237080501149952,4.046750783920288
+3,C03,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 4}",0.1476551870175975,3.5858707427978516
+4,C04,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",0.11896109258353942,3.620417356491089
+5,C05,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",0.1283603579681372,5.280364513397217
+6,C06,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 4}",0.14169900633633983,3.5836715698242188
+7,C07,"{""learning_rate"": 0.1, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",0.13131321326033438,3.4694583415985107
+8,C08,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",0.1299543102999074,3.5765867233276367
+9,C09,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",0.13747274444254287,5.136413335800171
+10,C10,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",0.11781034935941478,3.4811747074127197
+11,C11,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",0.12022166770114072,3.816476345062256
+12,C12,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",0.1575411374170883,4.090910911560059
+13,C13,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 3, ""min_samples_leaf"": 2}",0.1564099815078005,4.639022588729858
+14,C14,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 2}",0.13542670341439586,3.4225456714630127
+15,C15,"{""learning_rate"": 0.05, ""max_iter"": 50, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 4}",0.1479418269601473,3.5546844005584717

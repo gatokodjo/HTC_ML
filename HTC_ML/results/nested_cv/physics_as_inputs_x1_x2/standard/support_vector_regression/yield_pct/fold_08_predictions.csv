@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,8,68.075,66.0542359588995
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,8,73.0,70.31899364244008

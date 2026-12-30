@@ -1,0 +1,7 @@
+Feature,Yield_Constraint,HHV_Constraint
+Feedstock_DPS,0,0
+Temperature_C,-1,1
+Time_min,-1,1
+Biomass_Water_Ratio,0,0
+X1_InvTemp_perK,1,-1
+X2_LogSeverity,-1,1

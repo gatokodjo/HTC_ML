@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 12,
+    "Held_Out_Condition": "C12",
+    "Best_Parameters": "{\"C\": 100.0, \"epsilon\": 0.025, \"gamma\": \"scale\"}",
+    "Best_Inner_Balanced_MAE": 1.3366035658565345,
+    "Elapsed_Seconds": 1.632127285003662
+}

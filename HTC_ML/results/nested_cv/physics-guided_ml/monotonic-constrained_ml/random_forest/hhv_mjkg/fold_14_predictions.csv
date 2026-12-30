@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_19,C14,CNS,Physics-guided ML,Monotonic-constrained ML,Random Forest,HHV_MJkg,14,29.86,29.680662336317774
+DPS_19,C14,DPS,Physics-guided ML,Monotonic-constrained ML,Random Forest,HHV_MJkg,14,23.71,25.07840098766043

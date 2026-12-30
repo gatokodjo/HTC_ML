@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_08,C07,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,7,29.36,29.612748448964393
+DPS_08,C07,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,7,24.55,23.625936871981214

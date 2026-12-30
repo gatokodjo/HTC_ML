@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,3,31.41,29.583716046731034
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,3,24.39,24.470221944444443

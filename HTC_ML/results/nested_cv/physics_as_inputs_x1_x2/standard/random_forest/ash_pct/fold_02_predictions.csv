@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.98,1.9451883730158739
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.97,1.9451883730158739
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,2.0,1.9451883730158739
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,2.0,1.9451883730158739
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.99,1.9451883730158739
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,2.03,1.9451883730158739
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.48,1.6304484126984136
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.78,1.6304484126984136
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.68,1.6304484126984136
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.64,1.6304484126984136
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.64,1.6304484126984136
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.61,1.6304484126984136

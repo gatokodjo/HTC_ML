@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,66.525,65.57316675521358
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,61.95,65.57316675521358
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,65.65,65.57316675521358
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,65.925,65.57316675521358
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,68.15,65.57316675521358
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,67.7,65.57316675521358
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,64.95,64.31280183301381
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,65.08,64.31280183301381
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,64.88,64.31280183301381
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,65.48,64.31280183301381
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,64.75,64.31280183301381
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Yield_pct,2,65.35,64.31280183301381

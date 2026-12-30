@@ -1,0 +1,601 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,1,63.5,68.51548855573917
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,1,65.25,67.26666911129472
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,66.525,62.02792383194217
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,61.95,62.02792383194217
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,65.65,62.02792383194217
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,65.925,62.02792383194217
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,68.15,62.02792383194217
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,67.7,62.02792383194217
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,64.95,60.398577260986364
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,65.08,60.398577260986364
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,64.88,60.398577260986364
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,65.48,60.398577260986364
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,64.75,60.398577260986364
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,2,65.35,60.398577260986364
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,3,60.975,58.09814951073994
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,3,54.5,57.19203839962882
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,4,66.6666666666667,64.19392092686522
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,4,54.6,63.52079592686522
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,5,66.5,69.73126407863495
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,5,67.13,68.52911130085717
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,6,70.25,71.63141997340746
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,6,73.5,70.32010052896301
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,7,66.05,62.954378466862465
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,7,60.55,62.00764235575135
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,8,68.075,69.09693918634345
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,8,73.0,67.71582807523232
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,9,67.075,65.8211529444621
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,9,68.5,64.58587516668432
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,10,64.725,63.37527590592549
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,10,64.75,62.19833146148105
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,11,62.75,60.16600714212602
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,11,53.85,59.36093769768157
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,12,64.55,72.09217621212566
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,12,64.25,70.66029587024532
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,13,70.75,70.48232807447054
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,13,73.38,69.19684196335943
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,14,60.235,61.984984657541304
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,14,60.78,60.78637354643019
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,15,60.0,62.2675502014263
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Yield_pct,15,55.25,61.28956409031519
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,1,63.5,67.63943523319752
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,1,65.25,66.66289759976777
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,66.525,66.65866548917896
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,61.95,66.65866548917896
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,65.65,66.65866548917896
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,65.925,66.65866548917896
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,68.15,66.65866548917896
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,67.7,66.65866548917896
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,64.95,59.67496572801666
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,65.08,59.67496572801666
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,64.88,59.67496572801666
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,65.48,59.67496572801666
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,64.75,59.67496572801666
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,2,65.35,59.67496572801666
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,3,60.975,61.3622695744185
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,3,54.5,58.08101732816573
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,4,66.6666666666667,64.4563036218563
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,4,54.6,61.59567764419577
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,5,66.5,68.57214034736566
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,5,67.13,68.7892061615498
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,6,70.25,65.38815001447351
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,6,73.5,67.44852559646817
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,7,66.05,62.24371622048217
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,7,60.55,63.71436421064209
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,8,68.075,66.0542359588995
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,8,73.0,70.31899364244008
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,9,67.075,65.38473852400556
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,9,68.5,64.10782306393104
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,10,64.725,63.36884168101457
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,10,64.75,62.17429748592344
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,11,62.75,61.62775068485364
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,11,53.85,57.04400326463572
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,12,64.55,64.73414593058992
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,12,64.25,64.47288309142418
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,13,70.75,67.85877138502347
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,13,73.38,71.27466947065481
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,14,60.235,63.506962313385046
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,14,60.78,61.57388495524324
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,15,60.0,64.97477401793591
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Yield_pct,15,55.25,57.349200077215386
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,1,63.5,68.09007583648122
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,1,65.25,68.71014751893276
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,66.525,64.73726587712262
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,61.95,64.73726587712262
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,65.65,64.73726587712262
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,65.925,64.73726587712262
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,68.15,64.73726587712262
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,67.7,64.73726587712262
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,64.95,61.733210910414414
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,65.08,61.733210910414414
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,64.88,61.733210910414414
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,65.48,61.733210910414414
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,64.75,61.733210910414414
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,2,65.35,61.733210910414414
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,3,60.975,58.27784888352799
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,3,54.5,52.31304756294503
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,4,66.6666666666667,63.14735097714366
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,4,54.6,61.38558037186924
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,5,66.5,69.3214171110632
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,5,67.13,70.1671906380807
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,6,70.25,65.46466783004392
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,6,73.5,68.17496200234831
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,7,66.05,62.5782847967494
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,7,60.55,64.36560549270399
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,8,68.075,67.60407046057777
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,8,73.0,74.5291435112892
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,9,67.075,64.51080576302843
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,9,68.5,63.379370747836035
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,10,64.725,61.825810660550225
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,10,64.75,61.1821979680557
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,11,62.75,62.921661596157705
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,11,53.85,56.63855310325121
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,12,64.55,64.50469745716953
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,12,64.25,65.66951769416058
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,13,70.75,72.38228858177538
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,13,73.38,76.56157775729997
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,14,60.235,65.30706668743959
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,14,60.78,62.6251045286107
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,15,60.0,65.89065425710153
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Yield_pct,15,55.25,56.92869106846241
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,1,63.5,67.24351952380952
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,1,65.25,68.69573035714288
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,66.525,64.08637498362896
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,61.95,64.08637498362896
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,65.65,64.08637498362896
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,65.925,64.08637498362896
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,68.15,64.08637498362896
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,67.7,64.08637498362896
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,64.95,63.228050123720365
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,65.08,63.228050123720365
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,64.88,63.228050123720365
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,65.48,63.228050123720365
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,64.75,63.228050123720365
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,2,65.35,63.228050123720365
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,3,60.975,61.27283412698412
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,3,54.5,57.54392285714288
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,4,66.6666666666667,65.47413272005771
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,4,54.6,64.82260300865798
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,5,66.5,68.067
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,5,67.13,69.2991666666667
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,6,70.25,66.20070714285713
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,6,73.5,66.55373198412698
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,7,66.05,60.7410661849237
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,7,60.55,58.85759451825703
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,8,68.075,66.4642422852912
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,8,73.0,66.52394882079273
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,9,67.075,66.12121220238095
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,9,68.5,65.62682095238092
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,10,64.725,64.27887539478182
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,10,64.75,62.8010107506623
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,11,62.75,60.003004391128215
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,11,53.85,58.9038660938699
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,12,64.55,66.86409466519862
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,12,64.25,67.27850190677788
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,13,70.75,67.07240179080853
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,13,73.38,67.19072679080853
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,14,60.235,62.4786071428572
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,14,60.78,57.85025000000007
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,15,60.0,63.67942142857149
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Yield_pct,15,55.25,58.45300380952387
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,1,63.5,66.63852474416866
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,1,65.25,66.00872714802688
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,66.525,65.79814229129944
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,61.95,65.79814229129944
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,65.65,65.79814229129944
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,65.925,65.79814229129944
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,68.15,65.79814229129944
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,67.7,65.79814229129944
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,64.95,62.301975940475785
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,65.08,62.301975940475785
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,64.88,62.301975940475785
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,65.48,62.301975940475785
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,64.75,62.301975940475785
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,2,65.35,62.301975940475785
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,3,60.975,63.08633990777062
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,3,54.5,60.405444540873575
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,4,66.6666666666667,63.44311546310691
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,4,54.6,61.915154623031064
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,5,66.5,65.87501023160021
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,5,67.13,66.59970643733726
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,6,70.25,67.67386888593259
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,6,73.5,71.16197736309881
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,7,66.05,59.894401722879024
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,7,60.55,57.562923155280664
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,8,68.075,67.35365848160798
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,8,73.0,70.1127868013788
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,9,67.075,66.4081026509763
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,9,68.5,64.83619574676683
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,10,64.725,66.93140116370769
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,10,64.75,65.20282353577875
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,11,62.75,58.613102892086125
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,11,53.85,54.67961153358382
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,12,64.55,67.52798126565393
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,12,64.25,66.58225482150756
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,13,70.75,69.87090707640047
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,13,73.38,71.8119277721963
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,14,60.235,63.819550992744695
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,14,60.78,60.76064598321021
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,15,60.0,62.867494541516436
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Yield_pct,15,55.25,57.366166295287506
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,1,29.85,28.454694748424423
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,1,20.63,21.70246377729581
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.82,29.526424016811934
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.48,29.526424016811934
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.24,29.526424016811934
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.73,29.526424016811934
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.43,29.526424016811934
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.26,29.526424016811934
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,21.91,22.801157112897343
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.19,22.801157112897343
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.37,22.801157112897343
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.83,22.801157112897343
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,21.59,22.801157112897343
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.71,22.801157112897343
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,3,31.41,30.977281927670777
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,3,24.39,24.268051158440006
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,4,28.82,29.444172105539653
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,4,24.27,22.446796777455663
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,5,28.91,28.191065340003895
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,5,21.26,21.51414226308082
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,6,27.89,28.451832653765475
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,6,20.2,21.601486610240304
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,7,29.36,30.360513198655998
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,7,24.55,23.37678616453526
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,8,29.0,28.497883419802474
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,8,21.64,21.8060885480076
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,9,29.01,29.28524697809084
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,9,22.08,22.571400824244684
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,10,30.17,29.605719498107902
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,10,21.83,22.96418103656944
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,11,29.83,30.294396589825787
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,11,25.33,23.45593505136425
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,12,29.61,29.465184380520544
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,12,23.01,22.575420600992985
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,13,29.29,28.210613247787286
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,13,21.64,21.375967578495946
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,14,29.86,30.67184816153214
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,14,23.71,23.758462334760484
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,15,29.65,30.338519386855495
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,15,23.63,23.41830941310221
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,1,29.85,28.32144306820892
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,1,20.63,22.185919909966895
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,29.82,30.056992273243527
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,29.48,30.056992273243527
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,29.24,30.056992273243527
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,29.73,30.056992273243527
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,29.43,30.056992273243527
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,29.26,30.056992273243527
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,21.91,22.825501871754383
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,22.19,22.825501871754383
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,22.37,22.825501871754383
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,22.83,22.825501871754383
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,21.59,22.825501871754383
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,2,22.71,22.825501871754383
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,3,31.41,28.471430187962113
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,3,24.39,25.498283356953497
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,4,28.82,28.958542731807192
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,4,24.27,23.016230835319597
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,5,28.91,28.324293393685586
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,5,21.26,21.725946546481758
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,6,27.89,28.30888995563513
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,6,20.2,22.542004622602576
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,7,29.36,29.221343175447892
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,7,24.55,23.259452188981847
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,8,29.0,28.99012594896311
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,8,21.64,21.341037418171307
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,9,29.01,28.27511290866453
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,9,22.08,23.709505233215115
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,10,30.17,28.45515844452747
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,10,21.83,24.167300153250114
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,11,29.83,30.01691354868614
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,11,25.33,24.131803840087205
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,12,29.61,26.838970019082463
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,12,23.01,25.644656898155418
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,13,29.29,28.017761871003515
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,13,21.64,22.14098336611683
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,14,29.86,29.593191318535563
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,14,23.71,24.31708117708748
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,15,29.65,28.96364693750952
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,HHV_MJkg,15,23.63,25.136572829144704
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,1,29.85,28.22682143627382
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,1,20.63,21.758898503266533
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,29.82,29.93307601200537
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,29.48,29.93307601200537
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,29.24,29.93307601200537
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,29.73,29.93307601200537
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,29.43,29.93307601200537
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,29.26,29.93307601200537
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,21.91,22.585048456086735
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,22.19,22.585048456086735
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,22.37,22.585048456086735
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,22.83,22.585048456086735
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,21.59,22.585048456086735
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,2,22.71,22.585048456086735
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,3,31.41,29.250721146742734
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,3,24.39,25.835772582311655
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,4,28.82,29.534844470615838
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,4,24.27,22.62489512479879
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,5,28.91,27.989160060575855
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,5,21.26,21.570142142223553
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,6,27.89,28.607290559226474
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,6,20.2,21.454600649983366
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,7,29.36,29.812438565616432
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,7,24.55,22.195098329941043
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,8,29.0,29.399869229019735
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,8,21.64,19.603335435607637
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,9,29.01,28.61547448234319
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,9,22.08,23.21438742164148
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,10,30.17,29.172822365272488
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,10,21.83,23.64358112507447
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,11,29.83,29.955537011883838
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,11,25.33,24.227933259183047
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,12,29.61,28.1633589865332
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,12,23.01,25.807460215494558
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,13,29.29,28.17310298133491
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,13,21.64,21.614402568722376
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,14,29.86,29.83730657549532
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,14,23.71,24.174521457833958
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,15,29.65,29.419691995933707
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,HHV_MJkg,15,23.63,24.624591147378542
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,1,29.85,28.924100000000006
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,1,20.63,21.94369682539684
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,29.82,29.324140088367532
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,29.48,29.324140088367532
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,29.24,29.324140088367532
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,29.73,29.324140088367532
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,29.43,29.324140088367532
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,29.26,29.324140088367532
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,21.91,23.080557021867023
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,22.19,23.080557021867023
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,22.37,23.080557021867023
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,22.83,23.080557021867023
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,21.59,23.080557021867023
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,2,22.71,23.080557021867023
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,3,31.41,29.583716046731034
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,3,24.39,24.470221944444443
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,4,28.82,29.487035684260185
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,4,24.27,22.364056505383505
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,5,28.91,29.00649999999999
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,5,21.26,21.598522222222254
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,6,27.89,28.92556137640824
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,6,20.2,21.664288612776126
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,7,29.36,29.5521756578782
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,7,24.55,23.63867436566125
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,8,29.0,29.73347392886353
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,8,21.64,21.189225329809105
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,9,29.01,29.391349079809075
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,9,22.08,22.26835167082917
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,10,30.17,29.325249052572552
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,10,21.83,22.978441963591962
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,11,29.83,30.342164603174616
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,11,25.33,23.89785814130315
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,12,29.61,29.41946303779555
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,12,23.01,22.431985026362526
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,13,29.29,28.975254957026195
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,13,21.64,21.398711025363546
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,14,29.86,29.756531632059026
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,14,23.71,24.849314632034613
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,15,29.65,29.398103055555556
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,HHV_MJkg,15,23.63,24.754599999999982
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,1,29.85,28.540378184080744
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,1,20.63,22.016223217950753
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,29.82,29.010804353418308
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,29.48,29.010804353418308
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,29.24,29.010804353418308
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,29.73,29.010804353418308
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,29.43,29.010804353418308
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,29.26,29.010804353418308
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,21.91,23.26629612747999
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,22.19,23.26629612747999
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,22.37,23.26629612747999
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,22.83,23.26629612747999
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,21.59,23.26629612747999
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,2,22.71,23.26629612747999
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,3,31.41,29.494393468182352
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,3,24.39,23.68514613385873
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,4,28.82,29.46965761975851
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,4,24.27,22.3731156579172
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,5,28.91,29.167557797386024
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,5,21.26,21.675286424075775
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,6,27.89,29.252189505235833
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,6,20.2,21.47369366719115
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,7,29.36,30.020175422345357
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,7,24.55,24.110141710112632
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,8,29.0,29.43800778037705
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,8,21.64,21.39038838984836
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,9,29.01,29.40229802640045
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,9,22.08,22.557112695128595
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,10,30.17,29.327147298057724
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,10,21.83,22.58430023794356
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,11,29.83,29.825824181529434
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,11,25.33,23.632883288078762
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,12,29.61,29.42075704529347
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,12,23.01,22.501028573127353
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,13,29.29,28.956059410379577
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,13,21.64,21.357056728126587
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,14,29.86,30.492223043566778
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,14,23.71,24.963600038532302
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,15,29.65,29.69898123479799
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,HHV_MJkg,15,23.63,24.47102788056052
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,1,1.77,1.7658115544511956
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,1,1.31,1.4845615544511956
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.98,1.9726550070306828
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.97,1.9726550070306828
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,2.0,1.9726550070306828
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,2.0,1.9726550070306828
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.99,1.9726550070306828
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,2.03,1.9726550070306828
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.48,1.6229998346168897
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.78,1.6229998346168897
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.68,1.6229998346168897
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.64,1.6229998346168897
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.64,1.6229998346168897
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,2,1.61,1.6229998346168897
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,3,2.2,2.350075617808675
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,3,2.05,1.9880243357573928
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,4,1.67,1.9385165041402423
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,4,1.95,1.6264331708069089
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,5,1.66,1.78451791707064
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,5,1.04,1.446569199121922
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,6,1.78,1.5764501152919292
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,6,1.32,1.230296269138083
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,7,2.32,2.1516987125676046
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,7,1.87,1.8050320459009381
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,8,1.99,1.779223550520626
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,8,1.43,1.4381979094949848
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,9,1.99,1.8934110600879943
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,9,1.62,1.6084110600879942
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,10,1.98,2.0085260775865055
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,10,1.4,1.7322760775865056
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,11,2.33,2.0871766454834244
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,11,1.99,1.8009266454834243
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,12,1.99,2.0901219338604364
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,12,1.58,1.8067886005271032
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,13,1.91,1.7354079005483924
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,13,1.38,1.457074567215059
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,14,2.17,2.174305090232745
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,14,1.85,1.8872217568994116
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,15,1.93,2.117247937233432
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,Ash_pct,15,1.83,1.8209979372334322
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,1,1.77,1.7233337320370414
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,1,1.31,1.4994628858767067
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.98,1.9390828384442815
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.97,1.9390828384442815
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,2.0,1.9390828384442815
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,2.0,1.9390828384442815
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.99,1.9390828384442815
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,2.03,1.9390828384442815
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.48,1.5856520801970597
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.78,1.5856520801970597
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.68,1.5856520801970597
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.64,1.5856520801970597
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.64,1.5856520801970597
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,2,1.61,1.5856520801970597
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,3,2.2,2.0229433258491145
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,3,2.05,1.9101365383264748
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,4,1.67,1.8551434715538533
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,4,1.95,1.618130112293171
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,5,1.66,1.7705791911827775
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,5,1.04,1.5054248536840191
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,6,1.78,1.7228380233423766
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,6,1.32,1.3369697097193232
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,7,2.32,2.002506124223001
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,7,1.87,1.8134330345193324
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,8,1.99,1.9145561557688047
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,8,1.43,1.3665794107023437
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,9,1.99,1.8272343181351058
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,9,1.62,1.4768216748807035
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,10,1.98,2.056279986657588
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,10,1.4,1.7051882128907345
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,11,2.33,1.993243673215668
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,11,1.99,1.9002577791810762
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,12,1.99,1.8889046975311006
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,12,1.58,1.7818602066726326
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,13,1.91,1.8852485597214161
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,13,1.38,1.366245738030723
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,14,2.17,2.2450051854615163
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,14,1.85,1.7775449929604445
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,15,1.93,2.102736851804573
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Support Vector Regression,Ash_pct,15,1.83,1.950041275807885
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,1,1.77,1.7526691654442692
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,1,1.31,1.4263530199316934
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.98,1.9649814998389281
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.97,1.9649814998389281
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,2.0,1.9649814998389281
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,2.0,1.9649814998389281
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.99,1.9649814998389281
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,2.03,1.9649814998389281
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.48,1.6247319999478735
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.78,1.6247319999478735
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.68,1.6247319999478735
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.64,1.6247319999478735
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.64,1.6247319999478735
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,2,1.61,1.6247319999478735
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,3,2.2,2.168271576487141
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,3,2.05,1.9923151051905361
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,4,1.67,1.9238390883078145
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,4,1.95,1.5834081785735354
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,5,1.66,1.7623404884837541
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,5,1.04,1.4849648216985114
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,6,1.78,1.6758098949999722
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,6,1.32,1.335841771071786
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,7,2.32,2.066093775585584
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,7,1.87,1.8475761900627579
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,8,1.99,1.8001280836579603
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,8,1.43,1.4217054071904962
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,9,1.99,1.8138344240661175
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,9,1.62,1.5487993313307933
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,10,1.98,2.0245747699353114
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,10,1.4,1.7722564014426085
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,11,2.33,2.0293612906413783
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,11,1.99,1.8559592665809816
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,12,1.99,2.0104624472228494
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,12,1.58,1.7787667072379854
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,13,1.91,1.8153515455451783
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,13,1.38,1.448418021617883
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,14,2.17,2.1505110318762926
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,14,1.85,1.8790216580842147
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,15,1.93,2.153434602755604
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Gaussian Process Regression,Ash_pct,15,1.83,1.9659477455993861
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,1,1.77,1.7960796361971356
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,1,1.31,1.3851744444444447
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.98,1.9451883730158739
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.97,1.9451883730158739
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,2.0,1.9451883730158739
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,2.0,1.9451883730158739
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.99,1.9451883730158739
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,2.03,1.9451883730158739
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.48,1.6304484126984136
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.78,1.6304484126984136
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.68,1.6304484126984136
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.64,1.6304484126984136
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.64,1.6304484126984136
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,2,1.61,1.6304484126984136
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,3,2.2,2.1610511409423907
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,3,2.05,1.8508995421245413
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,4,1.67,1.9298837407037417
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,4,1.95,1.590007518592518
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,5,1.66,1.7938925000000012
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,5,1.04,1.4670638888888885
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,6,1.78,1.8648350072150064
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,6,1.32,1.2748730158730175
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,7,2.32,2.049166084022187
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,7,1.87,1.8012551812076796
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,8,1.99,1.8517662465312466
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,8,1.43,1.3909494289044282
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,9,1.99,1.9439271087246084
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,9,1.62,1.571869253246753
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,10,1.98,2.0348208301420803
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,10,1.4,1.7066968500943498
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,11,2.33,1.9699000000000013
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,11,1.99,1.8403000000000012
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,12,1.99,1.9767661950549453
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,12,1.58,1.6559890415140408
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,13,1.91,1.7822231834831832
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,13,1.38,1.3570032858807863
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,14,2.17,2.278616666666668
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,14,1.85,1.9282857142857166
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,15,1.93,2.159021746031745
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Random Forest,Ash_pct,15,1.83,1.908576222111223
+CNS_01,C01,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,1,1.77,1.8153742876884722
+DPS_01,C01,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,1,1.31,1.386535270619866
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.98,1.9345034359767912
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.97,1.9345034359767912
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,2.0,1.9345034359767912
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,2.0,1.9345034359767912
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.99,1.9345034359767912
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,2.03,1.9345034359767912
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.48,1.614381018411995
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.78,1.614381018411995
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.68,1.614381018411995
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.64,1.614381018411995
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.64,1.614381018411995
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,2,1.61,1.614381018411995
+CNS_04,C03,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,3,2.2,2.240676421933268
+DPS_04,C03,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,3,2.05,1.9342858190945864
+CNS_05,C04,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,4,1.67,1.8608507942824757
+DPS_05,C04,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,4,1.95,1.4809770479122288
+CNS_06,C05,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,5,1.66,1.7583462271978514
+DPS_06,C05,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,5,1.04,1.3849862991646986
+CNS_07,C06,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,6,1.78,1.7554421438640815
+DPS_07,C06,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,6,1.32,1.2930603244949181
+CNS_08,C07,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,7,2.32,2.028902363161838
+DPS_08,C07,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,7,1.87,1.756649366292714
+CNS_09,C08,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,8,1.99,1.814062722597438
+DPS_09,C08,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,8,1.43,1.261969609657338
+CNS_11,C09,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,9,1.99,1.9965115753309484
+DPS_11,C09,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,9,1.62,1.6394824627136306
+CNS_12,C10,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,10,1.98,1.9783995859430006
+DPS_12,C10,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,10,1.4,1.6631038511748963
+CNS_15,C11,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,11,2.33,1.8872196541327306
+DPS_15,C11,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,11,1.99,1.8190185421186356
+CNS_16,C12,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,12,1.99,2.0782117984727186
+DPS_16,C12,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,12,1.58,1.7233271302165736
+CNS_18,C13,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,13,1.91,1.7298751121828704
+DPS_18,C13,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,13,1.38,1.2667996026161552
+CNS_19,C14,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,14,2.17,2.3230152208208192
+DPS_19,C14,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,14,1.85,1.9998509230995667
+CNS_20,C15,CNS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,15,1.93,2.214652631309174
+DPS_20,C15,DPS,"Physics as inputs (X1, X2)",Standard,Gradient Boosting,Ash_pct,15,1.83,1.934567894975

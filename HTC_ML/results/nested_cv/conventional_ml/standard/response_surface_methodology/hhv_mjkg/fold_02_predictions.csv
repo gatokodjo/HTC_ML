@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.82,30.040000120774916
+CNS_03,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.48,30.040000120774916
+CNS_10,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.24,30.040000120774916
+CNS_13,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.73,30.040000120774916
+CNS_14,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.43,30.040000120774916
+CNS_17,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.26,30.040000120774916
+DPS_02,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,21.91,23.309136962812058
+DPS_03,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.19,23.309136962812058
+DPS_10,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.37,23.309136962812058
+DPS_13,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.83,23.309136962812058
+DPS_14,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,21.59,23.309136962812058
+DPS_17,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.71,23.309136962812058

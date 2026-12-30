@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 6,
+    "Held_Out_Condition": "C06",
+    "Best_Parameters": "{\"max_depth\": 4, \"max_features\": 1.0, \"min_samples_leaf\": 1}",
+    "Best_Inner_Balanced_MAE": 0.6336484208982722,
+    "Elapsed_Seconds": 11.2990083694458
+}

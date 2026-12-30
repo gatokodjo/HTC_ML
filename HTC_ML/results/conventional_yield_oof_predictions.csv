@@ -1,0 +1,241 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,1,63.5,66.60792832422997
+DPS_01,C01,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,1,65.25,67.06646828516753
+CNS_02,C02,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,66.525,64.12476377843075
+CNS_03,C02,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,61.95,64.12476377843075
+CNS_10,C02,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,65.65,64.12476377843075
+CNS_13,C02,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,65.925,64.12476377843075
+CNS_14,C02,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,68.15,64.12476377843075
+CNS_17,C02,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,67.7,64.12476377843075
+DPS_02,C02,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,64.95,61.84693242812472
+DPS_03,C02,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,65.08,61.84693242812472
+DPS_10,C02,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,64.88,61.84693242812472
+DPS_13,C02,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,65.48,61.84693242812472
+DPS_14,C02,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,64.75,61.84693242812472
+DPS_17,C02,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,2,65.35,61.84693242812472
+CNS_04,C03,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,3,60.975,58.939529095072864
+DPS_04,C03,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,3,54.5,51.0973484140251
+CNS_05,C04,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,4,66.6666666666667,62.19615616654454
+DPS_05,C04,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,4,54.6,60.19145461282244
+CNS_06,C05,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,5,66.5,67.03647034682882
+DPS_06,C05,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,5,67.13,67.28838373237886
+CNS_07,C06,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,6,70.25,67.78262454122292
+DPS_07,C06,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,6,73.5,71.77117662391242
+CNS_08,C07,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,7,66.05,65.73489708671632
+DPS_08,C07,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,7,60.55,63.368131519787454
+CNS_09,C08,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,8,68.075,69.33988600149841
+DPS_09,C08,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,8,73.0,72.66931474295691
+CNS_11,C09,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,9,67.075,66.56100272217107
+DPS_11,C09,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,9,68.5,63.08473023051054
+CNS_12,C10,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,10,64.725,63.90706843881653
+DPS_12,C10,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,10,64.75,61.88799323429256
+CNS_15,C11,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,11,62.75,60.61757809832545
+DPS_15,C11,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,11,53.85,55.86699630885754
+CNS_16,C12,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,12,64.55,50.71754796958189
+DPS_16,C12,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,12,64.25,57.389127772058586
+CNS_18,C13,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,13,70.75,75.81618160780275
+DPS_18,C13,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,13,73.38,79.37332126484753
+CNS_19,C14,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,14,60.235,67.3064508106777
+DPS_19,C14,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,14,60.78,63.475683020802826
+CNS_20,C15,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,15,60.0,64.1872127502268
+DPS_20,C15,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,15,55.25,57.630918573319406
+CNS_01,C01,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,1,63.5,68.73031719124327
+DPS_01,C01,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,1,65.25,67.19330864423472
+CNS_02,C02,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,66.525,64.59539843740946
+CNS_03,C02,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,61.95,64.59539843740946
+CNS_10,C02,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,65.65,64.59539843740946
+CNS_13,C02,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,65.925,64.59539843740946
+CNS_14,C02,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,68.15,64.59539843740946
+CNS_17,C02,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,67.7,64.59539843740946
+DPS_02,C02,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,64.95,63.02218004660486
+DPS_03,C02,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,65.08,63.02218004660486
+DPS_10,C02,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,64.88,63.02218004660486
+DPS_13,C02,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,65.48,63.02218004660486
+DPS_14,C02,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,64.75,63.02218004660486
+DPS_17,C02,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,2,65.35,63.02218004660486
+CNS_04,C03,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,3,60.975,59.0604248229489
+DPS_04,C03,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,3,54.5,58.15431371183779
+CNS_05,C04,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,4,66.6666666666667,64.12816278367364
+DPS_05,C04,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,4,54.6,63.2997012452121
+CNS_06,C05,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,5,66.5,68.91077280035627
+DPS_06,C05,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,5,67.13,67.70862002257849
+CNS_07,C06,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,6,70.25,72.0933283169244
+DPS_07,C06,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,6,73.5,70.47939669299278
+CNS_08,C07,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,7,66.05,63.44541209972517
+DPS_08,C07,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,7,60.55,62.49867598861405
+CNS_09,C08,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,8,68.075,69.62528662875377
+DPS_09,C08,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,8,73.0,67.92545756892471
+CNS_11,C09,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,9,67.075,65.74507494994128
+DPS_11,C09,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,9,68.5,64.2247330695994
+CNS_12,C10,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,10,64.725,63.1228366590251
+DPS_12,C10,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,10,64.75,61.67428965047809
+CNS_15,C11,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,11,62.75,59.70732444542237
+DPS_15,C11,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,11,53.85,58.716469744567675
+CNS_16,C12,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,12,64.55,72.39697062393036
+DPS_16,C12,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,12,64.25,70.92744789207242
+CNS_18,C13,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,13,70.75,71.1605930716736
+DPS_18,C13,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,13,73.38,69.57845631953684
+CNS_19,C14,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,14,60.235,62.665106363470535
+DPS_19,C14,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,14,60.78,61.46649525235942
+CNS_20,C15,CNS,Conventional ML,Standard,Ridge Regression,Yield_pct,15,60.0,62.71909326617942
+DPS_20,C15,DPS,Conventional ML,Standard,Ridge Regression,Yield_pct,15,55.25,61.741107155068306
+CNS_01,C01,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,1,63.5,68.99279593351339
+DPS_01,C01,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,1,65.25,66.7365283579706
+CNS_02,C02,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,66.525,66.14715358394497
+CNS_03,C02,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,61.95,66.14715358394497
+CNS_10,C02,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,65.65,66.14715358394497
+CNS_13,C02,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,65.925,66.14715358394497
+CNS_14,C02,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,68.15,66.14715358394497
+CNS_17,C02,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,67.7,66.14715358394497
+DPS_02,C02,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,64.95,60.075113326755066
+DPS_03,C02,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,65.08,60.075113326755066
+DPS_10,C02,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,64.88,60.075113326755066
+DPS_13,C02,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,65.48,60.075113326755066
+DPS_14,C02,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,64.75,60.075113326755066
+DPS_17,C02,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,2,65.35,60.075113326755066
+CNS_04,C03,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,3,60.975,59.55566158476603
+DPS_04,C03,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,3,54.5,55.20563089326325
+CNS_05,C04,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,4,66.6666666666667,62.47569776538143
+DPS_05,C04,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,4,54.6,58.5056054733765
+CNS_06,C05,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,5,66.5,70.12485352228556
+DPS_06,C05,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,5,67.13,68.69910392726887
+CNS_07,C06,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,6,70.25,65.10349551985003
+DPS_07,C06,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,6,73.5,69.01230172793413
+CNS_08,C07,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,7,66.05,63.90224884681702
+DPS_08,C07,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,7,60.55,65.26811733576625
+CNS_09,C08,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,8,68.075,65.73497847422576
+DPS_09,C08,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,8,73.0,69.44575438265555
+CNS_11,C09,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,9,67.075,64.35594359068796
+DPS_11,C09,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,9,68.5,63.42567576805595
+CNS_12,C10,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,10,64.725,62.227884018593336
+DPS_12,C10,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,10,64.75,62.073522234165786
+CNS_15,C11,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,11,62.75,63.344683836254795
+DPS_15,C11,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,11,53.85,57.383750063345786
+CNS_16,C12,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,12,64.55,64.32129573551703
+DPS_16,C12,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,12,64.25,64.30096546506739
+CNS_18,C13,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,13,70.75,68.3181855221439
+DPS_18,C13,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,13,73.38,71.37133697660357
+CNS_19,C14,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,14,60.235,64.25438384925587
+DPS_19,C14,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,14,60.78,63.99617196962153
+CNS_20,C15,CNS,Conventional ML,Standard,Support Vector Regression,Yield_pct,15,60.0,65.32134288119602
+DPS_20,C15,DPS,Conventional ML,Standard,Support Vector Regression,Yield_pct,15,55.25,59.140645281867634
+CNS_01,C01,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,1,63.5,67.75021068771964
+DPS_01,C01,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,1,65.25,67.39540270024308
+CNS_02,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,66.525,65.29853968407988
+CNS_03,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,61.95,65.29853968407988
+CNS_10,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.65,65.29853968407988
+CNS_13,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.925,65.29853968407988
+CNS_14,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,68.15,65.29853968407988
+CNS_17,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,67.7,65.29853968407988
+DPS_02,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,64.95,61.51441710111372
+DPS_03,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.08,61.51441710111372
+DPS_10,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,64.88,61.51441710111372
+DPS_13,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.48,61.51441710111372
+DPS_14,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,64.75,61.51441710111372
+DPS_17,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,2,65.35,61.51441710111372
+CNS_04,C03,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,3,60.975,58.16786355402484
+DPS_04,C03,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,3,54.5,50.71883898732084
+CNS_05,C04,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,4,66.6666666666667,62.95133335244689
+DPS_05,C04,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,4,54.6,60.97849258799916
+CNS_06,C05,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,5,66.5,68.65850494452778
+DPS_06,C05,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,5,67.13,68.64111255549257
+CNS_07,C06,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,6,70.25,65.95163224414728
+DPS_07,C06,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,6,73.5,69.99133461383863
+CNS_08,C07,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,7,66.05,64.43042969730628
+DPS_08,C07,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,7,60.55,63.39359746870003
+CNS_09,C08,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,8,68.075,68.44924062443279
+DPS_09,C08,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,8,73.0,70.8774187928187
+CNS_11,C09,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,9,67.075,64.16071629481
+DPS_11,C09,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,9,68.5,62.837540361752794
+CNS_12,C10,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,10,64.725,61.38500820099958
+DPS_12,C10,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,10,64.75,61.268422782669276
+CNS_15,C11,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,11,62.75,61.192590200449764
+DPS_15,C11,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,11,53.85,57.46676220380685
+CNS_16,C12,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,12,64.55,61.466493034616754
+DPS_16,C12,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,12,64.25,58.43696201884154
+CNS_18,C13,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,13,70.75,74.18939008624993
+DPS_18,C13,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,13,73.38,77.900810018546
+CNS_19,C14,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,14,60.235,64.75304975421761
+DPS_19,C14,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,14,60.78,62.36570850046652
+CNS_20,C15,CNS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,15,60.0,63.88046788328001
+DPS_20,C15,DPS,Conventional ML,Standard,Gaussian Process Regression,Yield_pct,15,55.25,59.13634744423657
+CNS_01,C01,CNS,Conventional ML,Standard,Random Forest,Yield_pct,1,63.5,67.02218333333333
+DPS_01,C01,DPS,Conventional ML,Standard,Random Forest,Yield_pct,1,65.25,67.6435208333334
+CNS_02,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,66.525,64.94349136169751
+CNS_03,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,61.95,64.94349136169751
+CNS_10,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.65,64.94349136169751
+CNS_13,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.925,64.94349136169751
+CNS_14,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,68.15,64.94349136169751
+CNS_17,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,67.7,64.94349136169751
+DPS_02,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,64.95,64.21430883334624
+DPS_03,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.08,64.21430883334624
+DPS_10,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,64.88,64.21430883334624
+DPS_13,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.48,64.21430883334624
+DPS_14,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,64.75,64.21430883334624
+DPS_17,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.35,64.21430883334624
+CNS_04,C03,CNS,Conventional ML,Standard,Random Forest,Yield_pct,3,60.975,61.780570743145724
+DPS_04,C03,DPS,Conventional ML,Standard,Random Forest,Yield_pct,3,54.5,57.95762130952381
+CNS_05,C04,CNS,Conventional ML,Standard,Random Forest,Yield_pct,4,66.6666666666667,65.11172725328687
+DPS_05,C04,DPS,Conventional ML,Standard,Random Forest,Yield_pct,4,54.6,64.389609216532
+CNS_06,C05,CNS,Conventional ML,Standard,Random Forest,Yield_pct,5,66.5,65.8237281812201
+DPS_06,C05,DPS,Conventional ML,Standard,Random Forest,Yield_pct,5,67.13,66.26182689916884
+CNS_07,C06,CNS,Conventional ML,Standard,Random Forest,Yield_pct,6,70.25,65.71875454545452
+DPS_07,C06,DPS,Conventional ML,Standard,Random Forest,Yield_pct,6,73.5,66.08794317460317
+CNS_08,C07,CNS,Conventional ML,Standard,Random Forest,Yield_pct,7,66.05,60.32353999999997
+DPS_08,C07,DPS,Conventional ML,Standard,Random Forest,Yield_pct,7,60.55,58.8266
+CNS_09,C08,CNS,Conventional ML,Standard,Random Forest,Yield_pct,8,68.075,66.92261428571432
+DPS_09,C08,DPS,Conventional ML,Standard,Random Forest,Yield_pct,8,73.0,67.98805321428574
+CNS_11,C09,CNS,Conventional ML,Standard,Random Forest,Yield_pct,9,67.075,66.10577748015874
+DPS_11,C09,DPS,Conventional ML,Standard,Random Forest,Yield_pct,9,68.5,65.4894119047619
+CNS_12,C10,CNS,Conventional ML,Standard,Random Forest,Yield_pct,10,64.725,65.40752444985567
+DPS_12,C10,DPS,Conventional ML,Standard,Random Forest,Yield_pct,10,64.75,64.75105353174598
+CNS_15,C11,CNS,Conventional ML,Standard,Random Forest,Yield_pct,11,62.75,60.323766666666664
+DPS_15,C11,DPS,Conventional ML,Standard,Random Forest,Yield_pct,11,53.85,57.200816666666654
+CNS_16,C12,CNS,Conventional ML,Standard,Random Forest,Yield_pct,12,64.55,66.89208154761901
+DPS_16,C12,DPS,Conventional ML,Standard,Random Forest,Yield_pct,12,64.25,67.81449265873016
+CNS_18,C13,CNS,Conventional ML,Standard,Random Forest,Yield_pct,13,70.75,68.19901666666662
+DPS_18,C13,DPS,Conventional ML,Standard,Random Forest,Yield_pct,13,73.38,70.30821333333336
+CNS_19,C14,CNS,Conventional ML,Standard,Random Forest,Yield_pct,14,60.235,63.646000000000065
+DPS_19,C14,DPS,Conventional ML,Standard,Random Forest,Yield_pct,14,60.78,59.40932386363643
+CNS_20,C15,CNS,Conventional ML,Standard,Random Forest,Yield_pct,15,60.0,62.321382388888935
+DPS_20,C15,DPS,Conventional ML,Standard,Random Forest,Yield_pct,15,55.25,57.03083600000003
+CNS_01,C01,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,1,63.5,67.13991570592115
+DPS_01,C01,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,1,65.25,66.39056910235472
+CNS_02,C02,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,66.525,65.73572711271812
+CNS_03,C02,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,61.95,65.73572711271812
+CNS_10,C02,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,65.65,65.73572711271812
+CNS_13,C02,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,65.925,65.73572711271812
+CNS_14,C02,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,68.15,65.73572711271812
+CNS_17,C02,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,67.7,65.73572711271812
+DPS_02,C02,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,64.95,62.753548687488056
+DPS_03,C02,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,65.08,62.753548687488056
+DPS_10,C02,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,64.88,62.753548687488056
+DPS_13,C02,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,65.48,62.753548687488056
+DPS_14,C02,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,64.75,62.753548687488056
+DPS_17,C02,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,2,65.35,62.753548687488056
+CNS_04,C03,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,3,60.975,63.49471090349763
+DPS_04,C03,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,3,54.5,61.30725710761382
+CNS_05,C04,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,4,66.6666666666667,64.41262166370434
+DPS_05,C04,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,4,54.6,62.6448166415733
+CNS_06,C05,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,5,66.5,65.28381383720836
+DPS_06,C05,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,5,67.13,64.781734032282
+CNS_07,C06,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,6,70.25,68.23620106499874
+DPS_07,C06,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,6,73.5,71.91376263178515
+CNS_08,C07,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,7,66.05,61.89373102327672
+DPS_08,C07,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,7,60.55,60.2487809879764
+CNS_09,C08,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,8,68.075,69.19175348584646
+DPS_09,C08,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,8,73.0,72.0298529385841
+CNS_11,C09,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,9,67.075,66.8829233497526
+DPS_11,C09,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,9,68.5,65.53348804352652
+CNS_12,C10,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,10,64.725,66.06701563313031
+DPS_12,C10,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,10,64.75,64.94001317759361
+CNS_15,C11,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,11,62.75,59.8739596575768
+DPS_15,C11,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,11,53.85,53.96041428224297
+CNS_16,C12,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,12,64.55,66.26083597590936
+DPS_16,C12,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,12,64.25,64.95079932833653
+CNS_18,C13,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,13,70.75,69.6652359765912
+DPS_18,C13,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,13,73.38,72.45746219631212
+CNS_19,C14,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,14,60.235,63.81065917900756
+DPS_19,C14,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,14,60.78,60.67085992704057
+CNS_20,C15,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,15,60.0,62.99160696981347
+DPS_20,C15,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,15,55.25,58.52524124488756

@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,66.525,64.94349136169751
+CNS_03,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,61.95,64.94349136169751
+CNS_10,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.65,64.94349136169751
+CNS_13,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.925,64.94349136169751
+CNS_14,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,68.15,64.94349136169751
+CNS_17,C02,CNS,Conventional ML,Standard,Random Forest,Yield_pct,2,67.7,64.94349136169751
+DPS_02,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,64.95,64.21430883334624
+DPS_03,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.08,64.21430883334624
+DPS_10,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,64.88,64.21430883334624
+DPS_13,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.48,64.21430883334624
+DPS_14,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,64.75,64.21430883334624
+DPS_17,C02,DPS,Conventional ML,Standard,Random Forest,Yield_pct,2,65.35,64.21430883334624

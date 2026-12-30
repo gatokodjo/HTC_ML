@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_08,C07,CNS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,7,66.05,65.73489708671632
+DPS_08,C07,DPS,Conventional ML,Standard,Response Surface Methodology,Yield_pct,7,60.55,63.368131519787454

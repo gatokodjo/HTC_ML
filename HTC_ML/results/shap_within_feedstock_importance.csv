@@ -1,0 +1,19 @@
+Target,Scope,Explanation,Model,Feature,N_Runs,N_Conditions,Mean_Absolute_SHAP,Mean_Signed_SHAP,Importance_pct,Rank
+Ash_pct,CNS,Within-feedstock background,Random Forest,Temperature_C,20,15,0.13042258129077844,0.00024132868502231287,61.68018015676591,1
+Ash_pct,CNS,Within-feedstock background,Random Forest,Biomass_Water_Ratio,20,15,0.06738081051900131,-0.00046438526127850116,31.86611161034246,2
+Ash_pct,CNS,Within-feedstock background,Random Forest,Time_min,20,15,0.013646349353909055,0.0031698523147927773,6.453708232891644,3
+Ash_pct,DPS,Within-feedstock background,Random Forest,Temperature_C,20,15,0.20906633184549375,-0.008126094002027054,81.1247091678699,1
+Ash_pct,DPS,Within-feedstock background,Random Forest,Biomass_Water_Ratio,20,15,0.02678819970021141,-0.005780551763492107,10.394714876503974,2
+Ash_pct,DPS,Within-feedstock background,Random Forest,Time_min,20,15,0.0218552759716032,0.0032343277650479113,8.480575955626117,3
+HHV_MJkg,CNS,Within-feedstock background,Ridge Regression,Temperature_C,20,15,0.5028758850916989,-0.0022663507401571746,87.73661294724478,1
+HHV_MJkg,CNS,Within-feedstock background,Ridge Regression,Time_min,20,15,0.04195832832416231,0.009384346683717678,7.320457634231493,2
+HHV_MJkg,CNS,Within-feedstock background,Ridge Regression,Biomass_Water_Ratio,20,15,0.028331159852050935,-0.013352925607594237,4.942929418523723,3
+HHV_MJkg,DPS,Within-feedstock background,Ridge Regression,Temperature_C,20,15,1.0628973939036308,0.0057831514427749775,80.74814747314038,1
+HHV_MJkg,DPS,Within-feedstock background,Ridge Regression,Time_min,20,15,0.22508324678090283,0.0075047161924946815,17.099538778665462,2
+HHV_MJkg,DPS,Within-feedstock background,Ridge Regression,Biomass_Water_Ratio,20,15,0.02833115985205114,-0.013352925607594122,2.1523137481941705,3
+Yield_pct,CNS,Within-feedstock background,Gradient Boosting,Temperature_C,20,15,2.2259620592096323,0.03276692399760031,53.33027550315339,1
+Yield_pct,CNS,Within-feedstock background,Gradient Boosting,Biomass_Water_Ratio,20,15,1.1846601387267817,0.02922038604890328,28.382447631805434,2
+Yield_pct,CNS,Within-feedstock background,Gradient Boosting,Time_min,20,15,0.7632959718244238,0.03527608895586011,18.287276865041175,3
+Yield_pct,DPS,Within-feedstock background,Gradient Boosting,Temperature_C,20,15,4.638346220320254,-0.0011281129493337853,53.287457347595655,1
+Yield_pct,DPS,Within-feedstock background,Gradient Boosting,Biomass_Water_Ratio,20,15,2.981948583150925,0.10446470883801139,34.25799851706778,2
+Yield_pct,DPS,Within-feedstock background,Gradient Boosting,Time_min,20,15,1.08409165292171,-0.05576721514127646,12.454544135336555,3

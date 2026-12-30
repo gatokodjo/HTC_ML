@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,1,1.77,1.8898664330373682
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,1,1.31,1.4664747474985673

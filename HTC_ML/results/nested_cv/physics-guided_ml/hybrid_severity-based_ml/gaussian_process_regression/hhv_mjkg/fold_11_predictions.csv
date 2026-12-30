@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,11,29.83,30.299297698784137
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,HHV_MJkg,11,25.33,23.77435893539555

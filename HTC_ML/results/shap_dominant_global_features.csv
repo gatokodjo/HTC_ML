@@ -1,0 +1,4 @@
+Target,Scope,Explanation,Model,Feature,N_Runs,N_Conditions,Mean_Absolute_SHAP,Mean_Signed_SHAP,Importance_pct,Rank
+Ash_pct,Combined,Global background,Random Forest,Feedstock_DPS,40,15,0.18312914319681492,6.47630097698008e-18,46.25053313391026,1
+HHV_MJkg,Combined,Global background,Ridge Regression,Feedstock_DPS,40,15,3.4489156426863317,0.0,78.55105244018935,1
+Yield_pct,Combined,Global background,Gradient Boosting,Temperature_C,40,15,3.4321541397649407,0.015819405524136344,46.77885202994351,1

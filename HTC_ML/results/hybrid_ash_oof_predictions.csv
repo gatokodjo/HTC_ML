@@ -1,0 +1,241 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,1,1.77,1.890058816090405
+DPS_01,C01,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,1,1.31,1.4665417280960171
+CNS_02,C02,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.98,1.9881733334370546
+CNS_03,C02,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.97,1.9881733334370546
+CNS_10,C02,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,2.0,1.9881733334370546
+CNS_13,C02,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,2.0,1.9881733334370546
+CNS_14,C02,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.99,1.9881733334370546
+CNS_17,C02,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,2.03,1.9881733334370546
+DPS_02,C02,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.48,1.6326624589919199
+DPS_03,C02,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.78,1.6326624589919199
+DPS_10,C02,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.68,1.6326624589919199
+DPS_13,C02,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.64,1.6326624589919199
+DPS_14,C02,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.64,1.6326624589919199
+DPS_17,C02,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,2,1.61,1.6326624589919199
+CNS_04,C03,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,3,2.2,2.25645752684072
+DPS_04,C03,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,3,2.05,2.0473065126487464
+CNS_05,C04,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,4,1.67,2.0071383188828045
+DPS_05,C04,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,4,1.95,1.6177014039753885
+CNS_06,C05,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,5,1.66,1.8093587737349621
+DPS_06,C05,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,5,1.04,1.3480689869262374
+CNS_07,C06,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,6,1.78,1.7257638817656908
+DPS_07,C06,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,6,1.32,1.1907603725397125
+CNS_08,C07,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,7,2.32,2.0535806657644056
+DPS_08,C07,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,7,1.87,1.76318169881432
+CNS_09,C08,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,8,1.99,1.8703709196029001
+DPS_09,C08,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,8,1.43,1.455802875466469
+CNS_11,C09,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,9,1.99,1.8774423398883153
+DPS_11,C09,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,9,1.62,1.4503509575875255
+CNS_12,C10,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,10,1.98,2.0619259436650985
+DPS_12,C10,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,10,1.4,1.7675872843896299
+CNS_15,C11,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,11,2.33,2.1402180746660115
+DPS_15,C11,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,11,1.99,1.9181225967576436
+CNS_16,C12,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,12,1.99,1.9902398725729744
+DPS_16,C12,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,12,1.58,1.637240232521131
+CNS_18,C13,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,13,1.91,1.7579455685314107
+DPS_18,C13,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,13,1.38,1.278147027849407
+CNS_19,C14,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,14,2.17,2.169832955552809
+DPS_19,C14,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,14,1.85,1.9440356175335927
+CNS_20,C15,CNS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,15,1.93,2.0851711284585557
+DPS_20,C15,DPS,Physics-guided ML,Severity reference,Severity trend only,Ash_pct,15,1.83,1.7664217462701308
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,1,1.77,1.8682806182587155
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,1,1.31,1.4447635302643276
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.98,1.986306707692417
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.97,1.986306707692417
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,2.0,1.986306707692417
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,2.0,1.986306707692417
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.99,1.986306707692417
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,2.03,1.986306707692417
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.48,1.630795833247282
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.78,1.630795833247282
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.68,1.630795833247282
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.64,1.630795833247282
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.64,1.630795833247282
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,2,1.61,1.630795833247282
+CNS_04,C03,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,3,2.2,2.2688522663525723
+DPS_04,C03,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,3,2.05,2.0597012521605986
+CNS_05,C04,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,4,1.67,1.9981086757579898
+DPS_05,C04,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,4,1.95,1.6086717608505738
+CNS_06,C05,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,5,1.66,1.8354532508952575
+DPS_06,C05,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,5,1.04,1.3741634640865326
+CNS_07,C06,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,6,1.78,1.684740652926891
+DPS_07,C06,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,6,1.32,1.1497371437009118
+CNS_08,C07,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,7,2.32,2.109721800761558
+DPS_08,C07,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,7,1.87,1.8193228338114724
+CNS_09,C08,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,8,1.99,1.812703328285687
+DPS_09,C08,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,8,1.43,1.3981352841492558
+CNS_11,C09,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,9,1.99,1.8951432372346217
+DPS_11,C09,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,9,1.62,1.4680518549338322
+CNS_12,C10,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,10,1.98,2.04698766502758
+DPS_12,C10,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,10,1.4,1.7526490057521111
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,11,2.33,2.0787161459516286
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,11,1.99,1.856620668043261
+CNS_16,C12,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,12,1.99,2.130338906209036
+DPS_16,C12,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,12,1.58,1.7773392661571925
+CNS_18,C13,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,13,1.91,1.7713830786877869
+DPS_18,C13,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,13,1.38,1.291584538005783
+CNS_19,C14,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,14,2.17,2.171219839197452
+DPS_19,C14,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,14,1.85,1.9454225011782356
+CNS_20,C15,CNS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,15,1.93,2.103451227182555
+DPS_20,C15,DPS,Physics-guided ML,Hybrid severity-based ML,Ridge Regression,Ash_pct,15,1.83,1.78470184499413
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,1,1.77,1.9113739634861282
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,1,1.31,1.4871602163963362
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.98,2.0002583863395658
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.97,2.0002583863395658
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,2.0,2.0002583863395658
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,2.0,2.0002583863395658
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.99,2.0002583863395658
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,2.03,2.0002583863395658
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.48,1.6563525438410867
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.78,1.6563525438410867
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.68,1.6563525438410867
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.64,1.6563525438410867
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.64,1.6563525438410867
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,2,1.61,1.6563525438410867
+CNS_04,C03,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,3,2.2,2.271363820126649
+DPS_04,C03,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,3,2.05,2.0677264354742366
+CNS_05,C04,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,4,1.67,1.9994193597264023
+DPS_05,C04,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,4,1.95,1.6262173668167133
+CNS_06,C05,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,5,1.66,1.8268619042218808
+DPS_06,C05,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,5,1.04,1.3672971349023608
+CNS_07,C06,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,6,1.78,1.6994349126435762
+DPS_07,C06,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,6,1.32,1.1392922865348485
+CNS_08,C07,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,7,2.32,2.0710135743885343
+DPS_08,C07,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,7,1.87,1.783354075957195
+CNS_09,C08,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,8,1.99,1.8849634119755974
+DPS_09,C08,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,8,1.43,1.4685635040011629
+CNS_11,C09,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,9,1.99,1.8830660960320642
+DPS_11,C09,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,9,1.62,1.4578910040332747
+CNS_12,C10,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,10,1.98,2.064699960444484
+DPS_12,C10,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,10,1.4,1.768922391265575
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,11,2.33,2.1419400938293798
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,11,1.99,1.9221235249390418
+CNS_16,C12,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,12,1.99,2.015113325630363
+DPS_16,C12,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,12,1.58,1.6598005035836052
+CNS_18,C13,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,13,1.91,1.7577820977624563
+DPS_18,C13,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,13,1.38,1.2771633831598068
+CNS_19,C14,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,14,2.17,2.1748248930870933
+DPS_19,C14,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,14,1.85,1.9485398302567463
+CNS_20,C15,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,15,1.93,2.1457222192898624
+DPS_20,C15,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,15,1.83,1.8707381338440736
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,1,1.77,1.8898664330373682
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,1,1.31,1.4664747474985673
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.98,1.9298783892863196
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.97,1.9298783892863196
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,2.0,1.9298783892863196
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,2.0,1.9298783892863196
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.99,1.9298783892863196
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,2.03,1.9298783892863196
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.48,1.6903903051873765
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.78,1.6903903051873765
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.68,1.6903903051873765
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.64,1.6903903051873765
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.64,1.6903903051873765
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,2,1.61,1.6903903051873765
+CNS_04,C03,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,3,2.2,2.2571861772597894
+DPS_04,C03,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,3,2.05,2.0476826411667997
+CNS_05,C04,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,4,1.67,2.0056514280063023
+DPS_05,C04,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,4,1.95,1.6201986313851102
+CNS_06,C05,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,5,1.66,1.8218573247704677
+DPS_06,C05,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,5,1.04,1.381818308786139
+CNS_07,C06,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,6,1.78,1.72506916437178
+DPS_07,C06,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,6,1.32,1.1890662497418256
+CNS_08,C07,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,7,2.32,2.0531297993997923
+DPS_08,C07,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,7,1.87,1.763539795675262
+CNS_09,C08,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,8,1.99,1.8486352422471608
+DPS_09,C08,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,8,1.43,1.3804872899566218
+CNS_11,C09,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,9,1.99,1.8769994918667825
+DPS_11,C09,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,9,1.62,1.450152123510883
+CNS_12,C10,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,10,1.98,2.062148287978495
+DPS_12,C10,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,10,1.4,1.7675278046952894
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,11,2.33,2.0544703465636878
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,11,1.99,1.8493742243980944
+CNS_16,C12,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,12,1.99,2.1164763502371926
+DPS_16,C12,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,12,1.58,1.6915538776846193
+CNS_18,C13,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,13,1.91,1.7578447247240632
+DPS_18,C13,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,13,1.38,1.277407928519986
+CNS_19,C14,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,14,2.17,2.1706748140154164
+DPS_19,C14,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,14,1.85,1.9438942348067727
+CNS_20,C15,CNS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,15,1.93,2.170023589521536
+DPS_20,C15,DPS,Physics-guided ML,Hybrid severity-based ML,Gaussian Process Regression,Ash_pct,15,1.83,1.9150406879366957
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,1,1.77,1.7989842225186754
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,1,1.31,1.421150414409198
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.98,1.9848204347919456
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.97,1.9848204347919456
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,2.0,1.9848204347919456
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,2.0,1.9848204347919456
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.99,1.9848204347919456
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,2.03,1.9848204347919456
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.48,1.631842328147652
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.78,1.631842328147652
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.68,1.631842328147652
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.64,1.631842328147652
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.64,1.631842328147652
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,2,1.61,1.631842328147652
+CNS_04,C03,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,3,2.2,2.259128373436195
+DPS_04,C03,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,3,2.05,2.0481563096422604
+CNS_05,C04,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,4,1.67,1.956566759396661
+DPS_05,C04,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,4,1.95,1.568888095958915
+CNS_06,C05,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,5,1.66,1.7985755982920701
+DPS_06,C05,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,5,1.04,1.371469982317498
+CNS_07,C06,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,6,1.78,1.6927184693383022
+DPS_07,C06,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,6,1.32,1.1543082531465076
+CNS_08,C07,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,7,2.32,2.0579951146869195
+DPS_08,C07,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,7,1.87,1.7579318779699091
+CNS_09,C08,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,8,1.99,1.8462761245374064
+DPS_09,C08,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,8,1.43,1.413484013909523
+CNS_11,C09,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,9,1.99,1.8868268499694505
+DPS_11,C09,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,9,1.62,1.4730852729631547
+CNS_12,C10,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,10,1.98,2.0701279006395907
+DPS_12,C10,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,10,1.4,1.755296109306824
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,11,2.33,2.0222644374069483
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,11,1.99,1.9262957562104515
+CNS_16,C12,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,12,1.99,2.0224018551029483
+DPS_16,C12,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,12,1.58,1.673327040060092
+CNS_18,C13,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,13,1.91,1.7724700707730774
+DPS_18,C13,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,13,1.38,1.289721305319303
+CNS_19,C14,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,14,2.17,2.204189508929533
+DPS_19,C14,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,14,1.85,1.9531013467752532
+CNS_20,C15,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,15,1.93,2.123078793978868
+DPS_20,C15,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,Ash_pct,15,1.83,1.8367877759804239
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,1,1.77,1.8274561563912959
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,1,1.31,1.4133332284469453
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.98,1.9480330806903947
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.97,1.9480330806903947
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,2.0,1.9480330806903947
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,2.0,1.9480330806903947
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.99,1.9480330806903947
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,2.03,1.9480330806903947
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.48,1.6677901579974646
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.78,1.6677901579974646
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.68,1.6677901579974646
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.64,1.6677901579974646
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.64,1.6677901579974646
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,2,1.61,1.6677901579974646
+CNS_04,C03,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,3,2.2,2.2780559438643864
+DPS_04,C03,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,3,2.05,2.0689049296724127
+CNS_05,C04,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,4,1.67,1.9150029110039672
+DPS_05,C04,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,4,1.95,1.5779625395153616
+CNS_06,C05,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,5,1.66,1.8129000498757517
+DPS_06,C05,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,5,1.04,1.351610263067027
+CNS_07,C06,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,6,1.78,1.6501933618845224
+DPS_07,C06,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,6,1.32,1.1111475018270818
+CNS_08,C07,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,7,2.32,2.0895794986992606
+DPS_08,C07,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,7,1.87,1.7623721884487036
+CNS_09,C08,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,8,1.99,1.8579335751241748
+DPS_09,C08,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,8,1.43,1.4433655309877436
+CNS_11,C09,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,9,1.99,1.8903659465611273
+DPS_11,C09,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,9,1.62,1.4582411527206478
+CNS_12,C10,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,10,1.98,2.0588391447389136
+DPS_12,C10,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,10,1.4,1.7645004854634452
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,11,2.33,1.9838728616960188
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,11,1.99,2.0085989779673628
+CNS_16,C12,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,12,1.99,2.033936487761402
+DPS_16,C12,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,12,1.58,1.6447074710635932
+CNS_18,C13,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,13,1.91,1.709875841785626
+DPS_18,C13,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,13,1.38,1.2300773011036221
+CNS_19,C14,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,14,2.17,2.2368796779879347
+DPS_19,C14,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,14,1.85,1.9026253266530815
+CNS_20,C15,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,15,1.93,2.1062928455047847
+DPS_20,C15,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,15,1.83,1.7616364801666904

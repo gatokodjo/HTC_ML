@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.98,1.9678966863675444
+CNS_03,C02,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.97,1.9678966863675444
+CNS_10,C02,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,2.0,1.9678966863675444
+CNS_13,C02,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,2.0,1.9678966863675444
+CNS_14,C02,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.99,1.9678966863675444
+CNS_17,C02,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,2.03,1.9678966863675444
+DPS_02,C02,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.48,1.6182415139537514
+DPS_03,C02,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.78,1.6182415139537514
+DPS_10,C02,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.68,1.6182415139537514
+DPS_13,C02,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.64,1.6182415139537514
+DPS_14,C02,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.64,1.6182415139537514
+DPS_17,C02,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,2,1.61,1.6182415139537514

@@ -1,0 +1,4 @@
+Objective,Description,Evidence,Status
+1,"Develop conventional ML models for hydrochar yield, HHV and ash content.","Five core ML algorithms, RSM reference, three targets and nested grouped CV.",Completed
+2,"Compare conventional ML, physics as inputs and physics-guided ML.","Hybrid severity models, monotonic models, exploratory neural models, physical consistency checks and paired bootstrap comparisons.",Completed
+3,Identify influential variables using SHAP on the best-performing models.,Exact cross-validated global and within-feedstock SHAP explanations.,Completed

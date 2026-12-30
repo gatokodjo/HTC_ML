@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_15,C11,CNS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,11,2.33,1.9838728616960188
+DPS_15,C11,DPS,Physics-guided ML,Hybrid severity-based ML,Gradient Boosting,Ash_pct,11,1.99,2.0085989779673628

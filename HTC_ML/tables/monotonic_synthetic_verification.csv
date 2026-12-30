@@ -1,0 +1,5 @@
+Model,Target,Test_Pairs,Violations,MVR_pct,Status
+Random Forest,Yield_pct,1328,0,0.0,PASS
+Gradient Boosting,Yield_pct,1328,0,0.0,PASS
+Random Forest,HHV_MJkg,1328,0,0.0,PASS
+Gradient Boosting,HHV_MJkg,1328,0,0.0,PASS

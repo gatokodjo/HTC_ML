@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_09,C08,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,8,68.075,67.61660210578918
+DPS_09,C08,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,8,73.0,67.90822821409962

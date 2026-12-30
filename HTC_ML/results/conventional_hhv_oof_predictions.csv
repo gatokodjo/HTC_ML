@@ -1,0 +1,241 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,1,29.85,28.879279780888808
+DPS_01,C01,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,1,20.63,21.23894700401758
+CNS_02,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.82,30.040000120774916
+CNS_03,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.48,30.040000120774916
+CNS_10,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.24,30.040000120774916
+CNS_13,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.73,30.040000120774916
+CNS_14,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.43,30.040000120774916
+CNS_17,C02,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,29.26,30.040000120774916
+DPS_02,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,21.91,23.309136962812058
+DPS_03,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.19,23.309136962812058
+DPS_10,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.37,23.309136962812058
+DPS_13,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.83,23.309136962812058
+DPS_14,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,21.59,23.309136962812058
+DPS_17,C02,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,2,22.71,23.309136962812058
+CNS_04,C03,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,3,31.41,30.241339990247134
+DPS_04,C03,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,3,24.39,25.355143460183125
+CNS_05,C04,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,4,28.82,29.66654010486924
+DPS_05,C04,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,4,24.27,22.391234322154176
+CNS_06,C05,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,5,28.91,28.179938726854424
+DPS_06,C05,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,5,21.26,20.721454079676977
+CNS_07,C06,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,6,27.89,29.195663747090315
+DPS_07,C06,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,6,20.2,20.66204118789092
+CNS_08,C07,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,7,29.36,29.12477866100143
+DPS_08,C07,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,7,24.55,22.99228635913455
+CNS_09,C08,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,8,29.0,27.98034552550564
+DPS_09,C08,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,8,21.64,19.832795728288858
+CNS_11,C09,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,9,29.01,29.02027006505108
+DPS_11,C09,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,9,22.08,22.734434629155995
+CNS_12,C10,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,10,30.17,29.9608708741997
+DPS_12,C10,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,10,21.83,23.001241878516943
+CNS_15,C11,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,11,29.83,30.946251001243674
+DPS_15,C11,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,11,25.33,23.997491892977198
+CNS_16,C12,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,12,29.61,32.42393683335325
+DPS_16,C12,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,12,23.01,25.4670836312026
+CNS_18,C13,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,13,29.29,28.627919888865243
+DPS_18,C13,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,13,21.64,21.272194488424557
+CNS_19,C14,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,14,29.86,29.79420358608335
+DPS_19,C14,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,14,23.71,23.43022335673669
+CNS_20,C15,CNS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,15,29.65,30.001636526611897
+DPS_20,C15,DPS,Conventional ML,Standard,Response Surface Methodology,HHV_MJkg,15,23.63,24.177253629652288
+CNS_01,C01,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,1,29.85,28.47524324179988
+DPS_01,C01,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,1,20.63,21.705421395006375
+CNS_02,C02,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,29.82,29.49483889511346
+CNS_03,C02,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,29.48,29.49483889511346
+CNS_10,C02,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,29.24,29.49483889511346
+CNS_13,C02,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,29.73,29.49483889511346
+CNS_14,C02,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,29.43,29.49483889511346
+CNS_17,C02,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,29.26,29.49483889511346
+DPS_02,C02,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,21.91,22.74579421813764
+DPS_03,C02,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,22.19,22.74579421813764
+DPS_10,C02,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,22.37,22.74579421813764
+DPS_13,C02,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,22.83,22.74579421813764
+DPS_14,C02,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,21.59,22.74579421813764
+DPS_17,C02,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,2,22.71,22.74579421813764
+CNS_04,C03,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,3,31.41,30.957864348413043
+DPS_04,C03,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,3,24.39,24.248633579182275
+CNS_05,C04,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,4,28.82,29.428816951824448
+DPS_05,C04,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,4,24.27,22.43144162374046
+CNS_06,C05,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,5,28.91,28.27131295009059
+DPS_06,C05,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,5,21.26,21.418861698807724
+CNS_07,C06,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,6,27.89,27.908554542667726
+DPS_07,C06,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,6,20.2,21.076008610909195
+CNS_08,C07,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,7,29.36,30.378264516933363
+DPS_08,C07,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,7,24.55,23.37634351485447
+CNS_09,C08,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,8,29.0,28.52703299392852
+DPS_09,C08,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,8,21.64,21.835238122133646
+CNS_11,C09,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,9,29.01,29.399908901989747
+DPS_11,C09,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,9,22.08,22.527467957107856
+CNS_12,C10,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,10,30.17,29.629977048333487
+DPS_12,C10,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,10,21.83,22.988438586795027
+CNS_15,C11,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,11,29.83,30.38743765375316
+DPS_15,C11,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,11,25.33,23.38743765375316
+CNS_16,C12,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,12,29.61,29.437822552377813
+DPS_16,C12,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,12,23.01,22.548058772850254
+CNS_18,C13,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,13,29.29,28.227013186327117
+DPS_18,C13,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,13,21.64,21.374561935044255
+CNS_19,C14,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,14,29.86,30.69719562503277
+DPS_19,C14,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,14,23.71,23.765799082836512
+CNS_20,C15,CNS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,15,29.65,30.35299956793745
+DPS_20,C15,DPS,Conventional ML,Standard,Ridge Regression,HHV_MJkg,15,23.63,23.414761100528693
+CNS_01,C01,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,1,29.85,28.251043231279343
+DPS_01,C01,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,1,20.63,22.0298378175593
+CNS_02,C02,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,29.82,30.194317917593143
+CNS_03,C02,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,29.48,30.194317917593143
+CNS_10,C02,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,29.24,30.194317917593143
+CNS_13,C02,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,29.73,30.194317917593143
+CNS_14,C02,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,29.43,30.194317917593143
+CNS_17,C02,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,29.26,30.194317917593143
+DPS_02,C02,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,21.91,22.571230574406385
+DPS_03,C02,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,22.19,22.571230574406385
+DPS_10,C02,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,22.37,22.571230574406385
+DPS_13,C02,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,22.83,22.571230574406385
+DPS_14,C02,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,21.59,22.571230574406385
+DPS_17,C02,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,2,22.71,22.571230574406385
+CNS_04,C03,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,3,31.41,29.189567758681882
+DPS_04,C03,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,3,24.39,25.28325809000119
+CNS_05,C04,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,4,28.82,29.101020462543687
+DPS_05,C04,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,4,24.27,23.387217974968035
+CNS_06,C05,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,5,28.91,27.751371699091532
+DPS_06,C05,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,5,21.26,22.226478906249017
+CNS_07,C06,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,6,27.89,28.732945272276005
+DPS_07,C06,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,6,20.2,21.468305057723825
+CNS_08,C07,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,7,29.36,29.044581753454782
+DPS_08,C07,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,7,24.55,23.60144014633349
+CNS_09,C08,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,8,29.0,28.39714214040549
+DPS_09,C08,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,8,21.64,22.036915331423803
+CNS_11,C09,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,9,29.01,28.752860479680773
+DPS_11,C09,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,9,22.08,23.0904302099203
+CNS_12,C10,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,10,30.17,29.19032416706755
+DPS_12,C10,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,10,21.83,23.396432938414712
+CNS_15,C11,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,11,29.83,29.786074336945273
+DPS_15,C11,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,11,25.33,24.489425789344054
+CNS_16,C12,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,12,29.61,26.672578438352836
+DPS_16,C12,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,12,23.01,25.697584351023323
+CNS_18,C13,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,13,29.29,27.792588887232
+DPS_18,C13,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,13,21.64,22.737332429992858
+CNS_19,C14,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,14,29.86,29.247666867946577
+DPS_19,C14,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,14,23.71,24.032548175224434
+CNS_20,C15,CNS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,15,29.65,29.149800760150928
+DPS_20,C15,DPS,Conventional ML,Standard,Support Vector Regression,HHV_MJkg,15,23.63,24.326841158577757
+CNS_01,C01,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,1,29.85,28.270249212508272
+DPS_01,C01,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,1,20.63,21.91356175500303
+CNS_02,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,29.82,29.830763469929106
+CNS_03,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,29.48,29.830763469929106
+CNS_10,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,29.24,29.830763469929106
+CNS_13,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,29.73,29.830763469929106
+CNS_14,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,29.43,29.830763469929106
+CNS_17,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,29.26,29.830763469929106
+DPS_02,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,21.91,22.580080640113184
+DPS_03,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,22.19,22.580080640113184
+DPS_10,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,22.37,22.580080640113184
+DPS_13,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,22.83,22.580080640113184
+DPS_14,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,21.59,22.580080640113184
+DPS_17,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,2,22.71,22.580080640113184
+CNS_04,C03,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,3,31.41,29.591052015277736
+DPS_04,C03,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,3,24.39,25.43779879197443
+CNS_05,C04,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,4,28.82,29.482261796054292
+DPS_05,C04,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,4,24.27,22.564377510909157
+CNS_06,C05,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,5,28.91,27.907049947337303
+DPS_06,C05,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,5,21.26,21.64300054347874
+CNS_07,C06,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,6,27.89,29.111529458293894
+DPS_07,C06,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,6,20.2,20.636060118547686
+CNS_08,C07,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,7,29.36,30.128554394687043
+DPS_08,C07,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,7,24.55,22.370832576993468
+CNS_09,C08,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,8,29.0,28.855013967427247
+DPS_09,C08,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,8,21.64,19.739449739939104
+CNS_11,C09,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,9,29.01,28.685289817204954
+DPS_11,C09,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,9,22.08,23.19142783191667
+CNS_12,C10,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,10,30.17,29.244665682865858
+DPS_12,C10,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,10,21.83,23.49781498707281
+CNS_15,C11,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,11,29.83,30.152617892892145
+DPS_15,C11,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,11,25.33,24.06322744701024
+CNS_16,C12,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,12,29.61,28.386357989764203
+DPS_16,C12,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,12,23.01,25.81985872491394
+CNS_18,C13,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,13,29.29,28.216316296137343
+DPS_18,C13,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,13,21.64,21.617268403246683
+CNS_19,C14,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,14,29.86,30.00364625467952
+DPS_19,C14,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,14,23.71,23.821446621425487
+CNS_20,C15,CNS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,15,29.65,29.502992866509697
+DPS_20,C15,DPS,Conventional ML,Standard,Gaussian Process Regression,HHV_MJkg,15,23.63,24.26809398037345
+CNS_01,C01,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,1,29.85,28.84881816849816
+DPS_01,C01,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,1,20.63,21.3040826984127
+CNS_02,C02,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,29.82,29.389333605226476
+CNS_03,C02,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,29.48,29.389333605226476
+CNS_10,C02,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,29.24,29.389333605226476
+CNS_13,C02,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,29.73,29.389333605226476
+CNS_14,C02,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,29.43,29.389333605226476
+CNS_17,C02,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,29.26,29.389333605226476
+DPS_02,C02,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,21.91,22.750646930014426
+DPS_03,C02,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,22.19,22.750646930014426
+DPS_10,C02,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,22.37,22.750646930014426
+DPS_13,C02,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,22.83,22.750646930014426
+DPS_14,C02,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,21.59,22.750646930014426
+DPS_17,C02,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,2,22.71,22.750646930014426
+CNS_04,C03,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,3,31.41,29.506112115662116
+DPS_04,C03,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,3,24.39,23.850000985958488
+CNS_05,C04,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,4,28.82,29.53859758964891
+DPS_05,C04,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,4,24.27,21.97480601759352
+CNS_06,C05,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,5,28.91,28.975213465700982
+DPS_06,C05,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,5,21.26,21.383529025974028
+CNS_07,C06,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,6,27.89,29.32168136610895
+DPS_07,C06,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,6,20.2,21.690088099123106
+CNS_08,C07,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,7,29.36,29.59212662698414
+DPS_08,C07,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,7,24.55,23.912610000000015
+CNS_09,C08,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,8,29.0,29.51231999999998
+DPS_09,C08,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,8,21.64,21.617850000000026
+CNS_11,C09,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,9,29.01,29.35854488455989
+DPS_11,C09,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,9,22.08,22.308843809523818
+CNS_12,C10,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,10,30.17,29.563807529677938
+DPS_12,C10,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,10,21.83,22.28873785048284
+CNS_15,C11,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,11,29.83,30.206321858974366
+DPS_15,C11,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,11,25.33,23.875555383366642
+CNS_16,C12,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,12,29.61,29.43789712064565
+DPS_16,C12,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,12,23.01,22.188420043840747
+CNS_18,C13,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,13,29.29,28.85133599286336
+DPS_18,C13,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,13,21.64,21.14520094405594
+CNS_19,C14,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,14,29.86,29.576826071428567
+DPS_19,C14,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,14,23.71,24.48656428571427
+CNS_20,C15,CNS,Conventional ML,Standard,Random Forest,HHV_MJkg,15,29.65,29.248776388888885
+DPS_20,C15,DPS,Conventional ML,Standard,Random Forest,HHV_MJkg,15,23.63,24.79949999999997
+CNS_01,C01,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,1,29.85,28.576225823112114
+DPS_01,C01,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,1,20.63,21.591205214247136
+CNS_02,C02,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,29.82,29.15500986506352
+CNS_03,C02,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,29.48,29.15500986506352
+CNS_10,C02,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,29.24,29.15500986506352
+CNS_13,C02,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,29.73,29.15500986506352
+CNS_14,C02,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,29.43,29.15500986506352
+CNS_17,C02,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,29.26,29.15500986506352
+DPS_02,C02,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,21.91,23.1034127682266
+DPS_03,C02,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,22.19,23.1034127682266
+DPS_10,C02,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,22.37,23.1034127682266
+DPS_13,C02,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,22.83,23.1034127682266
+DPS_14,C02,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,21.59,23.1034127682266
+DPS_17,C02,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,2,22.71,23.1034127682266
+CNS_04,C03,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,3,31.41,29.46501977373649
+DPS_04,C03,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,3,24.39,24.05107817576227
+CNS_05,C04,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,4,28.82,29.4718193979631
+DPS_05,C04,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,4,24.27,22.332920967373852
+CNS_06,C05,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,5,28.91,29.312983363856034
+DPS_06,C05,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,5,21.26,21.53431191611848
+CNS_07,C06,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,6,27.89,29.306350761296848
+DPS_07,C06,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,6,20.2,21.35801069003171
+CNS_08,C07,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,7,29.36,29.612748448964393
+DPS_08,C07,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,7,24.55,23.625936871981214
+CNS_09,C08,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,8,29.0,29.601660877574613
+DPS_09,C08,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,8,21.64,21.414021353110037
+CNS_11,C09,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,9,29.01,29.42918977697821
+DPS_11,C09,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,9,22.08,22.53667972000906
+CNS_12,C10,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,10,30.17,29.297440555735665
+DPS_12,C10,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,10,21.83,22.575284347326093
+CNS_15,C11,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,11,29.83,29.715614475572398
+DPS_15,C11,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,11,25.33,23.561651317035047
+CNS_16,C12,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,12,29.61,29.397453416131963
+DPS_16,C12,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,12,23.01,22.432298191246407
+CNS_18,C13,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,13,29.29,28.484885728756563
+DPS_18,C13,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,13,21.64,21.549715271071996
+CNS_19,C14,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,14,29.86,30.158287807019313
+DPS_19,C14,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,14,23.71,24.881826455941106
+CNS_20,C15,CNS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,15,29.65,29.94873280427796
+DPS_20,C15,DPS,Conventional ML,Standard,Gradient Boosting,HHV_MJkg,15,23.63,25.60959811745733

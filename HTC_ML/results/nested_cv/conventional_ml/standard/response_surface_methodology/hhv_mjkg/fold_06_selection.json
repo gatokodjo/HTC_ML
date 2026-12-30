@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 6,
+    "Held_Out_Condition": "C06",
+    "Best_Parameters": "{}",
+    "Best_Inner_Balanced_MAE": 0.755102002767559,
+    "Elapsed_Seconds": 0.24747395515441895
+}

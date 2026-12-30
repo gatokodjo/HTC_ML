@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.82,29.526424016811934
+CNS_03,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.48,29.526424016811934
+CNS_10,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.24,29.526424016811934
+CNS_13,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.73,29.526424016811934
+CNS_14,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.43,29.526424016811934
+CNS_17,C02,CNS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,29.26,29.526424016811934
+DPS_02,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,21.91,22.801157112897343
+DPS_03,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.19,22.801157112897343
+DPS_10,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.37,22.801157112897343
+DPS_13,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.83,22.801157112897343
+DPS_14,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,21.59,22.801157112897343
+DPS_17,C02,DPS,"Physics as inputs (X1, X2)",Standard,Ridge Regression,HHV_MJkg,2,22.71,22.801157112897343

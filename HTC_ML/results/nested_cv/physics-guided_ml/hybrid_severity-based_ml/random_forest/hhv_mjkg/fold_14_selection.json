@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 14,
+    "Held_Out_Condition": "C14",
+    "Best_Parameters": "{\"max_depth\": 4, \"max_features\": 1.0, \"min_samples_leaf\": 1}",
+    "Best_Inner_Balanced_MAE": 0.6489785031698039,
+    "Elapsed_Seconds": 11.227405786514282
+}

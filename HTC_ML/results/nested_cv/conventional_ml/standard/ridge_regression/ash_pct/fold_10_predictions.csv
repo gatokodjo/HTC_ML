@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_12,C10,CNS,Conventional ML,Standard,Ridge Regression,Ash_pct,10,1.98,2.051103210483225
+DPS_12,C10,DPS,Conventional ML,Standard,Ridge Regression,Ash_pct,10,1.4,1.7111032104832251

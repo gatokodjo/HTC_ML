@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 9,
+    "Held_Out_Condition": "C09",
+    "Best_Parameters": "{\"C\": 0.1, \"epsilon\": 0.1, \"gamma\": 0.5}",
+    "Best_Inner_Balanced_MAE": 0.13265049084994182,
+    "Elapsed_Seconds": 2.7322731018066406
+}

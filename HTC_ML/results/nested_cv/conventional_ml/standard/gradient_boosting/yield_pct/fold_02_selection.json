@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 2,
+    "Held_Out_Condition": "C02",
+    "Best_Parameters": "{\"learning_rate\": 0.1, \"max_iter\": 100, \"max_leaf_nodes\": 7, \"min_samples_leaf\": 4}",
+    "Best_Inner_Balanced_MAE": 2.6610885226444125,
+    "Elapsed_Seconds": 3.2039377689361572
+}

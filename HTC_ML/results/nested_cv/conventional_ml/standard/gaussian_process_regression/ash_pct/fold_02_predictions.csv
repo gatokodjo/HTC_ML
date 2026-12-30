@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.98,1.9719202155660134
+CNS_03,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.97,1.9719202155660134
+CNS_10,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,2.0,1.9719202155660134
+CNS_13,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,2.0,1.9719202155660134
+CNS_14,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.99,1.9719202155660134
+CNS_17,C02,CNS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,2.03,1.9719202155660134
+DPS_02,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.48,1.630009668096886
+DPS_03,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.78,1.630009668096886
+DPS_10,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.68,1.630009668096886
+DPS_13,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.64,1.630009668096886
+DPS_14,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.64,1.630009668096886
+DPS_17,C02,DPS,Conventional ML,Standard,Gaussian Process Regression,Ash_pct,2,1.61,1.630009668096886

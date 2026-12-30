@@ -1,0 +1,11 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Seed,Outer_Fold,Observed,Predicted
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,3,2.2,2.2471833679356474
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2026,3,2.05,1.972538940064345
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,3,2.2,2.284282352497602
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2027,3,2.05,2.1094584492779167
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,3,2.2,2.236118299071112
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2028,3,2.05,2.008473827546425
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,3,2.2,2.2718980046786417
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2029,3,2.05,1.9911794233565827
+CNS_04,C03,CNS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,3,2.2,2.187672009631348
+DPS_04,C03,DPS,Conventional ML,Exploratory MLP,MLP,Ash_pct,2030,3,2.05,2.06469429708834

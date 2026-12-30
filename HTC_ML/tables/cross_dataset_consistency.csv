@@ -1,0 +1,14 @@
+Variable,Matching_Rows,Mismatched_Rows,Status
+Feedstock,40,0,PASS
+C_wt,40,0,PASS
+H_wt,40,0,PASS
+N_wt,40,0,PASS
+O_wt,40,0,PASS
+Raw_Ash,40,0,PASS
+Raw_HHV,40,0,PASS
+Temperature_C,40,0,PASS
+Time_min,40,0,PASS
+Biomass_Water_Ratio,40,0,PASS
+Yield_pct,40,0,PASS
+HHV_MJkg,40,0,PASS
+Ash_pct,40,0,PASS

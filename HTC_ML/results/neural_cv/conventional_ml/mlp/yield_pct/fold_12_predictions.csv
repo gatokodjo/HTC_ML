@@ -1,0 +1,11 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Seed,Outer_Fold,Observed,Predicted
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,12,64.55,68.47010167202932
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2026,12,64.25,69.92926675658647
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,12,64.55,68.89990995953946
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2027,12,64.25,70.72900095067804
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,12,64.55,68.8413964698214
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2028,12,64.25,70.25429691541159
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,12,64.55,68.26556110072534
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2029,12,64.25,70.83557101992369
+CNS_16,C12,CNS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,12,64.55,66.53701705616294
+DPS_16,C12,DPS,Conventional ML,Exploratory MLP,MLP,Yield_pct,2030,12,64.25,70.13081946846043

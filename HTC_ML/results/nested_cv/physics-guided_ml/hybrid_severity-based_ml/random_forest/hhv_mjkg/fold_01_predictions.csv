@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_01,C01,CNS,Physics-guided ML,Hybrid severity-based ML,Random Forest,HHV_MJkg,1,29.85,29.095867900821975
+DPS_01,C01,DPS,Physics-guided ML,Hybrid severity-based ML,Random Forest,HHV_MJkg,1,20.63,21.925663848056562

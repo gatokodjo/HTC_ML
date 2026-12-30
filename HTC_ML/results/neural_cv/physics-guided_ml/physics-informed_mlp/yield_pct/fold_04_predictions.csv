@@ -1,0 +1,11 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Seed,Outer_Fold,Observed,Predicted
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,4,66.6666666666667,63.5368619722268
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2026,4,54.6,62.73301087349901
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,4,66.6666666666667,62.68888723760533
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2027,4,54.6,62.469557464973775
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,4,66.6666666666667,64.43856141926804
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2028,4,54.6,61.99206385646258
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,4,66.6666666666667,64.4220226783414
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2029,4,54.6,62.09893534413883
+CNS_05,C04,CNS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,4,66.6666666666667,62.52068113025864
+DPS_05,C04,DPS,Physics-guided ML,Physics-informed MLP,Physics-informed MLP,Yield_pct,2030,4,54.6,61.480815270842726

@@ -1,0 +1,28 @@
+Scope,Target,Reference,Improved,Degraded,Unchanged,Total,Improved_pct
+CNS,Ash_pct,Conventional ML,0,5,0,5,0.0
+CNS,Ash_pct,Physics as inputs,2,3,0,5,40.0
+CNS,Ash_pct,Severity reference,0,5,0,5,0.0
+CNS,HHV_MJkg,Conventional ML,5,0,0,5,100.0
+CNS,HHV_MJkg,Physics as inputs,5,0,0,5,100.0
+CNS,HHV_MJkg,Severity reference,0,5,0,5,0.0
+CNS,Yield_pct,Conventional ML,5,0,0,5,100.0
+CNS,Yield_pct,Physics as inputs,5,0,0,5,100.0
+CNS,Yield_pct,Severity reference,0,5,0,5,0.0
+Combined,Ash_pct,Conventional ML,2,3,0,5,40.0
+Combined,Ash_pct,Physics as inputs,3,2,0,5,60.0
+Combined,Ash_pct,Severity reference,0,5,0,5,0.0
+Combined,HHV_MJkg,Conventional ML,5,0,0,5,100.0
+Combined,HHV_MJkg,Physics as inputs,5,0,0,5,100.0
+Combined,HHV_MJkg,Severity reference,1,4,0,5,20.0
+Combined,Yield_pct,Conventional ML,5,0,0,5,100.0
+Combined,Yield_pct,Physics as inputs,5,0,0,5,100.0
+Combined,Yield_pct,Severity reference,2,3,0,5,40.0
+DPS,Ash_pct,Conventional ML,2,3,0,5,40.0
+DPS,Ash_pct,Physics as inputs,2,3,0,5,40.0
+DPS,Ash_pct,Severity reference,1,4,0,5,20.0
+DPS,HHV_MJkg,Conventional ML,5,0,0,5,100.0
+DPS,HHV_MJkg,Physics as inputs,5,0,0,5,100.0
+DPS,HHV_MJkg,Severity reference,2,3,0,5,40.0
+DPS,Yield_pct,Conventional ML,4,1,0,5,80.0
+DPS,Yield_pct,Physics as inputs,3,2,0,5,60.0
+DPS,Yield_pct,Severity reference,2,3,0,5,40.0

@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_11,C09,CNS,Conventional ML,Standard,Gradient Boosting,Yield_pct,9,67.075,66.8829233497526
+DPS_11,C09,DPS,Conventional ML,Standard,Gradient Boosting,Yield_pct,9,68.5,65.53348804352652

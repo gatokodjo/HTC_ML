@@ -1,0 +1,3 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_20,C15,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,15,1.93,2.1457222192898624
+DPS_20,C15,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Ash_pct,15,1.83,1.8707381338440736

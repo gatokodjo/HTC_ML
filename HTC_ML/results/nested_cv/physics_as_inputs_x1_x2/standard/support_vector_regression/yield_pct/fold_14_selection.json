@@ -1,0 +1,7 @@
+{
+    "Outer_Fold": 14,
+    "Held_Out_Condition": "C14",
+    "Best_Parameters": "{\"C\": 100.0, \"epsilon\": 0.2, \"gamma\": \"scale\"}",
+    "Best_Inner_Balanced_MAE": 2.8679049987700016,
+    "Elapsed_Seconds": 1.8095932006835938
+}

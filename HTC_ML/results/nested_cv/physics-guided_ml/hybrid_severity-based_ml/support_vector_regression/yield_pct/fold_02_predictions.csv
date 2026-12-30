@@ -1,0 +1,13 @@
+Run_ID,Condition_ID,Feedstock,Approach,Variant,Model,Target,Outer_Fold,Observed,Predicted
+CNS_02,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,66.525,65.58965102188034
+CNS_03,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,61.95,65.58965102188034
+CNS_10,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,65.65,65.58965102188034
+CNS_13,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,65.925,65.58965102188034
+CNS_14,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,68.15,65.58965102188034
+CNS_17,C02,CNS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,67.7,65.58965102188034
+DPS_02,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,64.95,63.72722941399075
+DPS_03,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,65.08,63.72722941399075
+DPS_10,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,64.88,63.72722941399075
+DPS_13,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,65.48,63.72722941399075
+DPS_14,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,64.75,63.72722941399075
+DPS_17,C02,DPS,Physics-guided ML,Hybrid severity-based ML,Support Vector Regression,Yield_pct,2,65.35,63.72722941399075
